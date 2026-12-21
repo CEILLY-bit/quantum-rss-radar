@@ -12,7 +12,7 @@ feeds:
     display_name: "CCR"
     color: "#B22222"
     max_items: 5
-    min_score: 6.0
+    min_score: 5.5
     update_frequency: daily
 
   # 2. 水泥与混凝土复合材料
@@ -22,7 +22,7 @@ feeds:
     display_name: "CCC"
     color: "#1565C0"
     max_items: 5
-    min_score: 6.0
+    min_score: 5.5
     update_frequency: daily
 
   # 3. 建筑与建筑材料
@@ -32,7 +32,7 @@ feeds:
     display_name: "CBM"
     color: "#00897B"
     max_items: 5
-    min_score: 7.0
+    min_score: 6.0
     update_frequency: daily
 
   # 4. 二氧化碳利用
@@ -42,7 +42,7 @@ feeds:
     display_name: "JCO2U"
     color: "#2E7D32"
     max_items: 5
-    min_score: 6.5
+    min_score: 5.5
     update_frequency: daily
 
   # 5. 化学工程杂志
@@ -52,7 +52,7 @@ feeds:
     display_name: "CEJ"
     color: "#6A1B9A"
     max_items: 3
-    min_score: 7.5
+    min_score: 6.5
     update_frequency: daily
 
   # 6. 清洁生产杂志
@@ -62,7 +62,7 @@ feeds:
     display_name: "JCLP"
     color: "#43A047"
     max_items: 3
-    min_score: 7.0
+    min_score: 6.0
     update_frequency: daily
 
   # 7. 资源、保护与循环利用
@@ -72,7 +72,7 @@ feeds:
     display_name: "RCR"
     color: "#EF6C00"
     max_items: 3
-    min_score: 7.0
+    min_score: 6.0
     update_frequency: daily
 
   # 8. 国际陶瓷
@@ -82,7 +82,7 @@ feeds:
     display_name: "CI"
     color: "#795548"
     max_items: 3
-    min_score: 7.5
+    min_score: 6.5
     update_frequency: daily
 
   # 9. 建筑工程杂志
@@ -92,7 +92,7 @@ feeds:
     display_name: "JOBE"
     color: "#3949AB"
     max_items: 3
-    min_score: 7.0
+    min_score: 6.0
     update_frequency: daily
 
   # 10. 材料研究与技术杂志
@@ -102,5 +102,5 @@ feeds:
     display_name: "JMRT"
     color: "#C62828"
     max_items: 3
-    min_score: 7.5
+    min_score: 6.5
     update_frequency: daily
