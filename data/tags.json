@@ -1,0 +1,443 @@
+{
+  "tags": {
+    "-c2s": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:52:54.211109",
+      "last_seen": "2026-12-21T15:52:54.211113"
+    },
+    "carbonation": {
+      "count": 12,
+      "first_seen": "2026-12-21T15:52:54.211271",
+      "last_seen": "2026-12-21T16:03:45.691263"
+    },
+    "free-cao": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:52:54.211435",
+      "last_seen": "2026-12-21T15:52:54.211437"
+    },
+    "expansion": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:52:54.211938",
+      "last_seen": "2026-12-21T15:52:54.211942"
+    },
+    "densification": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:52:54.212296",
+      "last_seen": "2026-12-21T15:52:54.212299"
+    },
+    "phosphogypsum-based-composite-cementitious-material": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:35.885056",
+      "last_seen": "2026-12-21T15:54:35.885059"
+    },
+    "plain-round-bars": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:35.885321",
+      "last_seen": "2026-12-21T15:54:35.885324"
+    },
+    "interface-bond-mechanism": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:35.885630",
+      "last_seen": "2026-12-21T15:54:35.885633"
+    },
+    "age-dependent-evolution": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:35.885981",
+      "last_seen": "2026-12-21T15:54:35.885984"
+    },
+    "steel-slag-aggregates": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:45.056348",
+      "last_seen": "2026-12-21T15:54:45.056351"
+    },
+    "electrochemical-stabilization": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:45.056636",
+      "last_seen": "2026-12-21T15:54:45.056639"
+    },
+    "mineralization": {
+      "count": 4,
+      "first_seen": "2026-12-21T15:54:45.056982",
+      "last_seen": "2026-12-21T16:00:36.879101"
+    },
+    "asphalt-pavement": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:54:45.057331",
+      "last_seen": "2026-12-21T15:54:45.057335"
+    },
+    "waste-derived-carbon-carrier": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:09.650831",
+      "last_seen": "2026-12-21T15:56:09.650834"
+    },
+    "wet-grinding-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:09.651339",
+      "last_seen": "2026-12-21T15:56:09.651342"
+    },
+    "carbonation-curing": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:09.651717",
+      "last_seen": "2026-12-21T15:56:09.651720"
+    },
+    "co2-sequestration": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:09.652119",
+      "last_seen": "2026-12-21T15:56:09.652122"
+    },
+    "phosphogypsum": {
+      "count": 2,
+      "first_seen": "2026-12-21T15:56:32.440651",
+      "last_seen": "2026-12-21T15:57:21.500426"
+    },
+    "all-solid-waste-cementitious-materials": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:32.440989",
+      "last_seen": "2026-12-21T15:56:32.440992"
+    },
+    "simplex-centroid-design": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:32.441409",
+      "last_seen": "2026-12-21T15:56:32.441417"
+    },
+    "hydration-mechanism": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:32.441829",
+      "last_seen": "2026-12-21T15:56:32.441832"
+    },
+    "environmental-benefits": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:56:32.442209",
+      "last_seen": "2026-12-21T15:56:32.442212"
+    },
+    "phosphogypsum-binders": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:57:21.500773",
+      "last_seen": "2026-12-21T15:57:21.500776"
+    },
+    "interpretable-machine-learning": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:57:21.501164",
+      "last_seen": "2026-12-21T15:57:21.501168"
+    },
+    "28-day-strength": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:57:21.501565",
+      "last_seen": "2026-12-21T15:57:21.501569"
+    },
+    "feedstock-attributes": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:57:21.501961",
+      "last_seen": "2026-12-21T15:57:21.501964"
+    },
+    "magnesium-carbonate-cement": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:57:42.442086",
+      "last_seen": "2026-12-21T15:57:42.442090"
+    },
+    "nesquehonite": {
+      "count": 2,
+      "first_seen": "2026-12-21T15:57:42.442473",
+      "last_seen": "2026-12-21T15:59:20.234330"
+    },
+    "hydration": {
+      "count": 3,
+      "first_seen": "2026-12-21T15:57:42.442978",
+      "last_seen": "2026-12-21T16:00:36.881286"
+    },
+    "microstructure": {
+      "count": 2,
+      "first_seen": "2026-12-21T15:57:42.443421",
+      "last_seen": "2026-12-21T15:59:20.235371"
+    },
+    "recycled-fine-aggregate": {
+      "count": 2,
+      "first_seen": "2026-12-21T15:58:12.917456",
+      "last_seen": "2026-12-21T15:59:56.946087"
+    },
+    "nanomaterials": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:12.917922",
+      "last_seen": "2026-12-21T15:58:12.917925"
+    },
+    "self-sensing-cementitious-composite": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:12.918441",
+      "last_seen": "2026-12-21T15:58:12.918444"
+    },
+    "conductive-aggregate": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:12.918866",
+      "last_seen": "2026-12-21T15:58:12.918869"
+    },
+    "reaxff": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:23.196605",
+      "last_seen": "2026-12-21T15:58:23.196608"
+    },
+    "calcium-carbonate-polymorphs": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:23.197031",
+      "last_seen": "2026-12-21T15:58:23.197035"
+    },
+    "molecular-dynamics-simulation": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:23.198090",
+      "last_seen": "2026-12-21T15:58:23.198093"
+    },
+    "carbonated-cement-hydrates": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:23.198632",
+      "last_seen": "2026-12-21T15:58:23.198635"
+    },
+    "reactive-mgo-cement": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:44.519307",
+      "last_seen": "2026-12-21T15:58:44.519311"
+    },
+    "hydrated-magnesium-carbonates": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:44.519921",
+      "last_seen": "2026-12-21T15:58:44.519925"
+    },
+    "humidity-response": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:44.520400",
+      "last_seen": "2026-12-21T15:58:44.520403"
+    },
+    "phase-stability": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:58:44.520908",
+      "last_seen": "2026-12-21T15:58:44.520911"
+    },
+    "accelerated-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:59:56.946563",
+      "last_seen": "2026-12-21T15:59:56.946566"
+    },
+    "waste-concrete": {
+      "count": 1,
+      "first_seen": "2026-12-21T15:59:56.947029",
+      "last_seen": "2026-12-21T15:59:56.947032"
+    },
+    "co2-mineralization": {
+      "count": 2,
+      "first_seen": "2026-12-21T15:59:56.947672",
+      "last_seen": "2026-12-21T16:00:07.273331"
+    },
+    "mswi-ash": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:07.273811",
+      "last_seen": "2026-12-21T16:00:07.273815"
+    },
+    "supplementary-cementitious-material": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:07.274265",
+      "last_seen": "2026-12-21T16:00:07.274268"
+    },
+    "solid-waste-utilization": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:07.274718",
+      "last_seen": "2026-12-21T16:00:07.274721"
+    },
+    "wet-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:27.711878",
+      "last_seen": "2026-12-21T16:00:27.711881"
+    },
+    "sulfoaluminate-cement": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:27.712409",
+      "last_seen": "2026-12-21T16:00:27.712412"
+    },
+    "carbonation-kinetics": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:27.713154",
+      "last_seen": "2026-12-21T16:00:27.713158"
+    },
+    "carbonation-mechanism": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:27.713867",
+      "last_seen": "2026-12-21T16:00:27.713872"
+    },
+    "yellow-phosphorus-slag": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:36.881902",
+      "last_seen": "2026-12-21T16:00:36.881907"
+    },
+    "dry-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:00:36.882475",
+      "last_seen": "2026-12-21T16:00:36.882479"
+    },
+    "recycled-concrete-fines": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:10.860009",
+      "last_seen": "2026-12-21T16:01:10.860012"
+    },
+    "semi-dry-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:10.860585",
+      "last_seen": "2026-12-21T16:01:10.860589"
+    },
+    "co2-uptake": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:10.861156",
+      "last_seen": "2026-12-21T16:01:10.861159"
+    },
+    "passivation-layer": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:10.861971",
+      "last_seen": "2026-12-21T16:01:10.861974"
+    },
+    "mswi-fly-ash": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:18.417259",
+      "last_seen": "2026-12-21T16:01:18.417262"
+    },
+    "contaminant-stabilization": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:18.418693",
+      "last_seen": "2026-12-21T16:01:18.418697"
+    },
+    "chemical-evolution": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:18.419368",
+      "last_seen": "2026-12-21T16:01:18.419372"
+    },
+    "sustainable-utilization": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:18.420125",
+      "last_seen": "2026-12-21T16:01:18.420129"
+    },
+    "alkali-activated-slag": {
+      "count": 4,
+      "first_seen": "2026-12-21T16:01:28.815408",
+      "last_seen": "2026-12-21T16:02:37.461491"
+    },
+    "silicate-modulus": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:28.815983",
+      "last_seen": "2026-12-21T16:01:28.815986"
+    },
+    "gelation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:28.816647",
+      "last_seen": "2026-12-21T16:01:28.816651"
+    },
+    "early-gel-morphology": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:28.817214",
+      "last_seen": "2026-12-21T16:01:28.817217"
+    },
+    "slag-paste": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:28.817869",
+      "last_seen": "2026-12-21T16:01:28.817874"
+    },
+    "machine-learning": {
+      "count": 2,
+      "first_seen": "2026-12-21T16:01:39.687792",
+      "last_seen": "2026-12-21T16:03:25.213705"
+    },
+    "performance-prediction": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:39.688416",
+      "last_seen": "2026-12-21T16:01:39.688419"
+    },
+    "design-space-exploration": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:39.689022",
+      "last_seen": "2026-12-21T16:01:39.689026"
+    },
+    "reactivity": {
+      "count": 2,
+      "first_seen": "2026-12-21T16:01:39.689876",
+      "last_seen": "2026-12-21T16:02:26.727813"
+    },
+    "water-absorption": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:49.473874",
+      "last_seen": "2026-12-21T16:01:49.473877"
+    },
+    "chloride-transport": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:49.474472",
+      "last_seen": "2026-12-21T16:01:49.474475"
+    },
+    "pore-path-resistance": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:49.475165",
+      "last_seen": "2026-12-21T16:01:49.475169"
+    },
+    "portland-cement-concrete": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:01:49.476364",
+      "last_seen": "2026-12-21T16:01:49.476367"
+    },
+    "zinc-gluconate": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:02:37.462154",
+      "last_seen": "2026-12-21T16:02:37.462157"
+    },
+    "retardation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:02:37.462764",
+      "last_seen": "2026-12-21T16:02:37.462767"
+    },
+    "dosage-dependence": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:02:37.463380",
+      "last_seen": "2026-12-21T16:02:37.463384"
+    },
+    "early-age-reaction": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:02:37.464129",
+      "last_seen": "2026-12-21T16:02:37.464133"
+    },
+    "self-sensing-cementitious-composites": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:25.212432",
+      "last_seen": "2026-12-21T16:03:25.212436"
+    },
+    "piezoresistive-response": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:25.213035",
+      "last_seen": "2026-12-21T16:03:25.213038"
+    },
+    "mwcnts": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:25.214339",
+      "last_seen": "2026-12-21T16:03:25.214342"
+    },
+    "compressive-stress-prediction": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:25.215283",
+      "last_seen": "2026-12-21T16:03:25.215286"
+    },
+    "fgd-gypsum": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:45.691899",
+      "last_seen": "2026-12-21T16:03:45.691903"
+    },
+    "direct-aqueous-mineral-carbonation": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:45.692559",
+      "last_seen": "2026-12-21T16:03:45.692562"
+    },
+    "gas-volumetric-flow-rate": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:45.693292",
+      "last_seen": "2026-12-21T16:03:45.693296"
+    },
+    "gas-liquid-mass-transfer": {
+      "count": 1,
+      "first_seen": "2026-12-21T16:03:45.693950",
+      "last_seen": "2026-12-21T16:03:45.693953"
+    }
+  },
+  "metadata": {
+    "last_updated": "2026-12-21T16:03:45.693973",
+    "total_tags": 87
+  }
+}

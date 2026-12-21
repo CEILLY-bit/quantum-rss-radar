@@ -1,0 +1,1550 @@
+{
+  "materials-v1-2:2242d9447240bb01:7b04a9c3f40d7878de1ce3d246ebc3577e7756d9dc8a74c31a55e03963e35ba7": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Ternesite Carbonation and Carbonation Mechanisms\",\"dimensions\":{\"topic_match\":{\"score\":7.0,\"reason\":\"标题显示研究对象为碳化γ-C2S压实体及残余游离CaO，涉及硅酸二钙碳化及碳化产物膨胀失稳；与方向2中Dicalcium silicate carbon",
+    "analysis": {
+      "paper_id": "2242d9447240bb01",
+      "relevance_score": 6.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.5,
+          "reason": "题名涉及碳化γ-C2S压坯中的残余游离CaO及膨胀诱导失稳，属于硅酸二钙碳化与碳化体稳定性范畴；但未涉及Ternesite（硫硅酸钙），故主题匹配度中等。",
+          "evidence": "仅有标题：Residual Free CaO In Carbonated γ-C2S Compacts: From Constrained Densification To Expansion-induced Instability"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供摘要，无法评价实验设计、原料配比、碳化条件及表征方法。",
+          "evidence": "无摘要；题名未披露实验方法。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供具体实验结果、定量数据或反应机制，不能推断。",
+          "evidence": "无摘要；题名未披露结果数据。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、制备工艺或反应机制层面的创新性。",
+          "evidence": "无摘要；仅题名，信息不足。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法具体判断对硫硅酸钙制备、固废配料或碳化实验设计的可迁移价值。",
+          "evidence": "无摘要；题名仅提示γ-C2S碳化体稳定性问题。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "碳化γ-C2S压坯中的残余游离CaO：从受限致密化到膨胀诱导的不稳定性",
+        "tldr": "【仅有标题】论文题名聚焦碳化γ-C2S压坯中残余游离CaO，关联受限致密化与膨胀诱导失稳。",
+        "motivation": "仅有标题，未提供摘要；无法确定研究背景、研究空白与目的。题名主题涉及碳化γ-C2S压坯中残余游离CaO及膨胀诱导失稳。",
+        "method": "未提供（仅有标题，无摘要及实验信息）。",
+        "result": "未提供（仅有标题，不得推断实验结果）。",
+        "conclusion": "未提供；不能推断主要结论、创新点或对硫硅酸钙研究的直接帮助。"
+      },
+      "keywords": [
+        "γ-C2S",
+        "carbonation",
+        "free CaO",
+        "expansion",
+        "densification"
+      ],
+      "direction": "Ternesite Carbonation and Carbonation Mechanisms"
+    },
+    "cached_at": "2026-12-21T15:52:54.210481"
+  },
+  "materials-v1-2:e8a2855b59a63967:58823667deb3c9b7117cf6dac934d50843f1038f09bd754d08c89f84e984ae81": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 7.2,\n      \"reason\": \"题名涉及钢渣CO2矿化及用作辅助胶凝材料，并含单乙醇胺（MEA）的类催化作用，属于工业固废碳矿化与碳化胶凝材料交叉主题；未涉及硫硅酸钙。\",\n      \"evidence\": \"标题：Enhanced CO2 Mineralization Of Steel Slag For Use As A Supplementary Cementitious Material: Catalytic-like Role Of Monoethanolamine (mea)\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未披露原材料、配比、碳化条件、表征方法及对照设计，无法评价方法参考价值。\",\n      \"evidence\": \"仅有标题，摘要缺失\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"未披露任何实验结果、定量数据或机理证据，无法评价结果参考价值。\",\n      \"evidence\": \"仅有标题，摘要缺失\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"标题提出MEA的类催化作用，但缺少摘要及正文证据，无法判断创新性。\",\n      \"evidence\": \"仅有标题，摘要缺失\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"无法判断具体可借鉴内容；仅题名提示钢渣碳化与辅助胶凝材料利用，但无方法或结果支撑。\",\n      \"evidence\": \"仅有标题，摘要缺失\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"增强钢",
+    "analysis": {
+      "paper_id": "e8a2855b59a63967",
+      "relevance_score": 7.2,
+      "dimensions": {
+        "topic_match": {
+          "score": 7.2,
+          "reason": "题名涉及钢渣CO2矿化及用作辅助胶凝材料，并含单乙醇胺（MEA）的类催化作用，属于工业固废碳矿化与碳化胶凝材料交叉主题；未涉及硫硅酸钙。",
+          "evidence": "标题：Enhanced CO2 Mineralization Of Steel Slag For Use As A Supplementary Cementitious Material: Catalytic-like Role Of Monoethanolamine (mea)"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未披露原材料、配比、碳化条件、表征方法及对照设计，无法评价方法参考价值。",
+          "evidence": "仅有标题，摘要缺失"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "未披露任何实验结果、定量数据或机理证据，无法评价结果参考价值。",
+          "evidence": "仅有标题，摘要缺失"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "标题提出MEA的类催化作用，但缺少摘要及正文证据，无法判断创新性。",
+          "evidence": "仅有标题，摘要缺失"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "无法判断具体可借鉴内容；仅题名提示钢渣碳化与辅助胶凝材料利用，但无方法或结果支撑。",
+          "evidence": "仅有标题，摘要缺失"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "增强钢",
+        "tldr": "",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:54:03.707506"
+  },
+  "materials-v1-2:84fc2f0d56583dd3:a21359fa4f335443949df04f7f1b28e953dc007a912f2feef45e5449060ca633": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Industrial Solid Waste Utilization and Mineral Carbonation\",\"dimensions\":{\"topic_match\":{\"score\":4.5,\"reason\":\"题名显示研究对象为磷石膏基复合胶凝材料与不同光圆钢筋的界面，涉及磷石膏这一工业固废的资源化利用，但未体现硫硅酸钙、碳化或矿相调控等核心主题，相关性有限。\",\"evidence\":\"标题涉及 phosphogypsum-based composite cementitious material 与 different plain round bars 的界面龄期演化及粘结机理；未提供摘要。\"},\"method_fit\":{\"score\":null,\"reason\":\"缺少摘要，无法评价原材料配比、制备条件、界面测试及表征方法。\",\"evidence\":\"仅有标题，未披露实验方法与关键参数。\"},\"results_value\":{\"score\":null,\"reason\":\"缺少摘要，无法提取定量结果、界面演化规律或粘结机理证据。\",\"evidence\":\"仅有标题，未提供实验结果。\"},\"novelty\":{\"score\":null,\"reason\":\"缺少摘要，无法判断材料体系、界面表征或机理方面的创新性。\",\"evidence\":\"仅有标题，未提供创新性信息。\"},\"transferability\":{\"score\":null,\"reason\":\"缺少摘要，无法判断对硫硅酸钙制备、固废配料、碳化实验设计或碳化产物利用的具体借鉴价值。\",\"evidence\":\"仅有标题，未提供可迁移的方法或结论。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"不同光圆钢筋与磷石膏基复合胶凝材料界面的龄期演化及粘结机理\",\"tldr\":\"【仅有标题】论文涉及不同光圆钢筋与磷石膏基复合胶凝材料界面的龄期演化及粘结机理，但未提供摘要。\",\"motivation\":\"未提供（仅有标题，无法确认研究背景、研究空白与目的）。\",\"method\":\"未提供（仅有标题，关键实验参数与表征方法未披露）。\",\"result\":\"未提供（仅有标题，不能推断实验结果）。\",\"conclusion\":\"未提供（仅有标题，无法总结主要结论、创新点及对本研究的帮助）。\"},\"keywords\":[\"phosphogypsum-based composite cementitious material\",\"plain round bars\",\"interface bond mechanism\",\"age-dependent evolution\"]}",
+    "analysis": {
+      "paper_id": "84fc2f0d56583dd3",
+      "relevance_score": 4.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 4.5,
+          "reason": "题名显示研究对象为磷石膏基复合胶凝材料与不同光圆钢筋的界面，涉及磷石膏这一工业固废的资源化利用，但未体现硫硅酸钙、碳化或矿相调控等核心主题，相关性有限。",
+          "evidence": "标题涉及 phosphogypsum-based composite cementitious material 与 different plain round bars 的界面龄期演化及粘结机理；未提供摘要。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "缺少摘要，无法评价原材料配比、制备条件、界面测试及表征方法。",
+          "evidence": "仅有标题，未披露实验方法与关键参数。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要，无法提取定量结果、界面演化规律或粘结机理证据。",
+          "evidence": "仅有标题，未提供实验结果。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "缺少摘要，无法判断材料体系、界面表征或机理方面的创新性。",
+          "evidence": "仅有标题，未提供创新性信息。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "缺少摘要，无法判断对硫硅酸钙制备、固废配料、碳化实验设计或碳化产物利用的具体借鉴价值。",
+          "evidence": "仅有标题，未提供可迁移的方法或结论。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "不同光圆钢筋与磷石膏基复合胶凝材料界面的龄期演化及粘结机理",
+        "tldr": "【仅有标题】论文涉及不同光圆钢筋与磷石膏基复合胶凝材料界面的龄期演化及粘结机理，但未提供摘要。",
+        "motivation": "未提供（仅有标题，无法确认研究背景、研究空白与目的）。",
+        "method": "未提供（仅有标题，关键实验参数与表征方法未披露）。",
+        "result": "未提供（仅有标题，不能推断实验结果）。",
+        "conclusion": "未提供（仅有标题，无法总结主要结论、创新点及对本研究的帮助）。"
+      },
+      "keywords": [
+        "phosphogypsum-based composite cementitious material",
+        "plain round bars",
+        "interface bond mechanism",
+        "age-dependent evolution"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:54:35.884348"
+  },
+  "materials-v1-2:b5585ccb28555e04:6d1d1451e5496262e95ff1d2a44557857bfa7b27a4aba5a861b34e1e603e2bd8": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Industrial Solid Waste Utilization and Mineral Carbonation\",\"dimensions\":{\"topic_match\":{\"score\":3.0,\"reason\":\"论文主题为钢渣骨料的电化学稳定化与矿化及其沥青路面应用，涉及工业固废与矿化，但与硫硅酸钙合成、碳化及水泥基胶凝材料无直接证据关联。\",\"evidence\":\"标题含“Steel Slag Aggregates”“Mineralization”，但应用对象为“Asphalt Pavements”，未涉及Ternesite、水泥化学或CO2矿化胶凝体系。\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，缺少摘要，无法评价原材料预处理、电化学参数、矿化条件、实验变量及表征方法。\",\"evidence\":\"摘要未提供，无法提取方法信息。\"},\"results_value\":{\"score\":null,\"reason\":\"仅有标题，缺少摘要，无法评价矿相演变、定量数据、反应机制或性能结果。\",\"evidence\":\"摘要未提供，无法提取结果信息。\"},\"novelty\":{\"score\":null,\"reason\":\"仅有标题，缺少摘要，无法判断材料体系、工艺或机制创新性。\",\"evidence\":\"摘要未提供，无法评价创新点。\"},\"transferability\":{\"score\":null,\"reason\":\"仅有标题，缺少摘要，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。\",\"evidence\":\"摘要未提供，无法提取可迁移的实验方案或机理结论。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"电化学驱动的钢渣骨料稳定化与矿化用于高性能沥青路面\",\"tldr\":\"【仅有标题】电化学驱动钢渣骨料稳定化与矿化，用于高性能沥青路面；摘要未提供，无法评估实验方法与结果。\",\"motivation\":\"未提供。仅标题，无法判断研究背景、现有研究空白及科学问题。\",\"method\":\"未提供。摘要缺失，无法提取原材料、配比、电化学/矿化条件及表征方法。\",\"result\":\"未提供。摘要缺失，无法提取定量数据、矿相演变或反应机理。\",\"conclusion\":\"未提供。仅有标题，无法总结主要结论、创新点及对本研究的借鉴价值。\"},\"keywords\":[\"steel slag aggregates\",\"electrochemical stabilization\",\"mineralization\",\"asphalt pavement\"]}",
+    "analysis": {
+      "paper_id": "b5585ccb28555e04",
+      "relevance_score": 3.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 3.0,
+          "reason": "论文主题为钢渣骨料的电化学稳定化与矿化及其沥青路面应用，涉及工业固废与矿化，但与硫硅酸钙合成、碳化及水泥基胶凝材料无直接证据关联。",
+          "evidence": "标题含“Steel Slag Aggregates”“Mineralization”，但应用对象为“Asphalt Pavements”，未涉及Ternesite、水泥化学或CO2矿化胶凝体系。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，缺少摘要，无法评价原材料预处理、电化学参数、矿化条件、实验变量及表征方法。",
+          "evidence": "摘要未提供，无法提取方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，缺少摘要，无法评价矿相演变、定量数据、反应机制或性能结果。",
+          "evidence": "摘要未提供，无法提取结果信息。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，缺少摘要，无法判断材料体系、工艺或机制创新性。",
+          "evidence": "摘要未提供，无法评价创新点。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，缺少摘要，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。",
+          "evidence": "摘要未提供，无法提取可迁移的实验方案或机理结论。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "电化学驱动的钢渣骨料稳定化与矿化用于高性能沥青路面",
+        "tldr": "【仅有标题】电化学驱动钢渣骨料稳定化与矿化，用于高性能沥青路面；摘要未提供，无法评估实验方法与结果。",
+        "motivation": "未提供。仅标题，无法判断研究背景、现有研究空白及科学问题。",
+        "method": "未提供。摘要缺失，无法提取原材料、配比、电化学/矿化条件及表征方法。",
+        "result": "未提供。摘要缺失，无法提取定量数据、矿相演变或反应机理。",
+        "conclusion": "未提供。仅有标题，无法总结主要结论、创新点及对本研究的借鉴价值。"
+      },
+      "keywords": [
+        "steel slag aggregates",
+        "electrochemical stabilization",
+        "mineralization",
+        "asphalt pavement"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:54:45.055568"
+  },
+  "materials-v1-2:22ad8a5f512a00d2:41b1634c6fac0c9bfdb79bfcabc8b9f4f34a5e992847976795d05d1aa8ab97eb": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 7.0,\n      \"reason\": \"仅题名显示涉及废弃物衍生碳载体、低碳泡沫混凝土、湿磨碳化、碳化养护及CO2封存，属于工业固废利用与矿物碳化方向；未涉及硫硅酸钙合成、矿相调控或硫硅酸钙碳化。\",\n      \"evidence\": \"题名：Waste-Derived Carbon Carrier For Low-Carbon Foamed Concrete: Coupling Mechanical Enhancement And CO<sub>2</sub> Sequestration Through Wet-Grinding Carbonation And Carbonation Curing\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供摘要。题名仅提及湿磨碳化与碳化养护，缺少原料、配比、温度、压力、时间、CO2浓度等关键参数，无法评价实验方法参考价值。\",\n      \"evidence\": \"仅有标题；摘要未提供。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无摘要及实验结果，无法提取定量数据、矿相演变或反应机制，禁止推断。\",\n      \"evidence\": \"仅有标题；摘要未提供。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断",
+    "analysis": {
+      "paper_id": "22ad8a5f512a00d2",
+      "relevance_score": 7.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 7.0,
+          "reason": "题名显示废弃物衍生碳载体、湿磨碳化、碳化养护及CO2封存，属于工业固废利用与矿物碳化方向，但未涉及硫硅酸钙。",
+          "evidence": "题名包含 Waste-Derived Carbon Carrier、Wet-Grinding Carbonation、Carbonation Curing、CO2 Sequestration 及 Low-Carbon Foamed Concrete。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "无摘要，未披露原料、配比、碳化条件及表征方法，无法评价实验方法参考价值。",
+          "evidence": "仅有论文标题。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "无摘要，无法提取实验结果、定量数据或反应机理。",
+          "evidence": "仅有论文标题。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "无摘要，无法判断材料体系、工艺或机制创新性。",
+          "evidence": "仅有论文标题。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "无摘要，无法明确对硫硅酸钙制备、固废配料或碳化实验设计的具体借鉴内容。",
+          "evidence": "仅有论文标题。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "废弃物衍生碳载体用于低碳泡沫混凝土：通过湿磨碳化与碳化养护协同实现力学增强和CO2封存",
+        "tldr": "【仅有标题】题名涉及废弃物衍生碳载体、湿磨碳化与碳化养护用于低碳泡沫混凝土，未提供摘要。",
+        "motivation": "未提供摘要，无法说明研究背景、现有研究空白及研究目的。",
+        "method": "未提供摘要，原材料、配比、碳化条件及表征方法均未披露。",
+        "result": "未提供摘要，无法提取实验结果、定量数据或反应机理。",
+        "conclusion": "仅有标题，无法概括主要结论、创新点或对硫硅酸钙研究的直接帮助；题名提示的方向需全文核实。"
+      },
+      "keywords": [
+        "waste-derived carbon carrier",
+        "wet-grinding carbonation",
+        "carbonation curing",
+        "CO2 sequestration",
+        "foamed concrete"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:56:09.649634"
+  },
+  "materials-v1-2:df4775074b189798:9a5ac73e547bd445d71f0cfce4db41c00cb2a3695943483be2d8d80e52dc334d": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Functional Cement-Based Materials\",\"dimensions\":{\"topic_match\":{\"score\":5.0,\"reason\":\"论文属于功能型水泥基材料中的自感知水泥基复合材料，涉及压阻响应与结构损伤监测，但与硫硅酸钙合成、固废资源化及CO2矿化核心方向无直接关联；按方向5拓展方向评价。\",\"evidence\":\"摘要报道自感知水泥基复合材料（SSCCs）、MWCNT锚定PE纤维、压阻响应及钢筋混凝土剪力墙损伤监测。\"},\"method_fit\":{\"score\":3.0,\"reason\":\"方法以力学性能、微观结构、阻抗和压阻测试为主，包含TGA估算MWCNT锚定量及全尺寸剪力墙往复循环加载；对硫硅酸钙煅烧制度、矿相调控及碳化条件设计的参考有限。\",\"evidence\":\"摘要给出MWCNT总掺量2 wt%、11组配合比、500和1000 J超声能量，并测试抗压/抗折强度、微观结构、阻抗、重复压缩压阻响应及TGA。\"},\"results_value\":{\"score\":2.5,\"reason\":\"论文提供强度提升、应变灵敏度系数和漂移率等定量结果，但研究对象为CNT涂层纤维自感知复合材料与剪力墙监测，不涉及矿相演变、碳化或水化机制，对核心课题直接参考价值低。\",\"evidence\":\"500 J涂层体系抗压强度提高6.2%、抗折提高10.2%，gauge factor为296.71（对照170.70）；传感器在边界和墙中心分别至漂移率1.40%和2.30%响应。\"},\"novelty\":{\"score\":5.0,\"reason\":\"将MWCNT锚定于PE纤维并与直接分散体系比较，结合不同超声能量和全尺寸剪力墙验证，在材料设计与结构监测层面具有一定新意；但对本课题的反应机理创新有限。\",\"evidence\":\"摘要比较MWCNT锚定PE纤维与同掺量直接分散体系，并研究500/1000 J超声能量下涂层完整性及全尺寸剪力墙监测表现。\"},\"transferability\":{\"score\":2.0,\"reason\":\"难以直接迁移至硫硅酸钙制备、固废配料或碳矿化实验；仅TGA定量、阻抗/压阻表征及传感器嵌入监测思路可作边缘方法参考。\",\"evidence\":\"摘要核心为MWCNT涂层PE纤维自感知复合材料的压阻性能及其在剪力墙损伤监测中的应用。\"}},\"evidence_confidence\":\"medium\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"用于钢筋混凝土剪力墙损伤监测的碳纳米管涂层聚乙烯纤维自感知水泥基复合材料\",\"tldr\":\"【基于摘要】采用MWCNT锚定PE纤维制备自感知水泥基复合材料，强度与压阻性能优于直接分散体系，并用于剪力墙损伤监测。\",\"motivation\":\"自感知水泥基复合材料可用于混凝土结构损伤监测，但MWCNT直接分散存在分散性和压阻稳定性问题。本文比较MWCNT锚定PE纤维与直接分散体系，考察超声能量对涂层及性能的影响，并验证嵌入式传感器在钢筋混凝土剪力墙循环侧向加载下的损伤监测能力。\",\"method\":\"以钢纤维和MWCNT锚定PE纤维（CCPE）制备自感知水泥基",
+    "analysis": {
+      "paper_id": "df4775074b189798",
+      "relevance_score": 3.6,
+      "dimensions": {
+        "topic_match": {
+          "score": 5.0,
+          "reason": "论文属于功能型水泥基材料中的自感知水泥基复合材料，涉及压阻响应与结构损伤监测，但与硫硅酸钙合成、固废资源化及CO2矿化核心方向无直接关联；按方向5拓展方向评价。",
+          "evidence": "摘要报道自感知水泥基复合材料（SSCCs）、MWCNT锚定PE纤维、压阻响应及钢筋混凝土剪力墙损伤监测。"
+        },
+        "method_fit": {
+          "score": 3.0,
+          "reason": "方法以力学性能、微观结构、阻抗和压阻测试为主，包含TGA估算MWCNT锚定量及全尺寸剪力墙往复循环加载；对硫硅酸钙煅烧制度、矿相调控及碳化条件设计的参考有限。",
+          "evidence": "摘要给出MWCNT总掺量2 wt%、11组配合比、500和1000 J超声能量，并测试抗压/抗折强度、微观结构、阻抗、重复压缩压阻响应及TGA。"
+        },
+        "results_value": {
+          "score": 2.5,
+          "reason": "论文提供强度提升、应变灵敏度系数和漂移率等定量结果，但研究对象为CNT涂层纤维自感知复合材料与剪力墙监测，不涉及矿相演变、碳化或水化机制，对核心课题直接参考价值低。",
+          "evidence": "500 J涂层体系抗压强度提高6.2%、抗折提高10.2%，gauge factor为296.71（对照170.70）；传感器在边界和墙中心分别至漂移率1.40%和2.30%响应。"
+        },
+        "novelty": {
+          "score": 5.0,
+          "reason": "将MWCNT锚定于PE纤维并与直接分散体系比较，结合不同超声能量和全尺寸剪力墙验证，在材料设计与结构监测层面具有一定新意；但对本课题的反应机理创新有限。",
+          "evidence": "摘要比较MWCNT锚定PE纤维与同掺量直接分散体系，并研究500/1000 J超声能量下涂层完整性及全尺寸剪力墙监测表现。"
+        },
+        "transferability": {
+          "score": 2.0,
+          "reason": "难以直接迁移至硫硅酸钙制备、固废配料或碳矿化实验；仅TGA定量、阻抗/压阻表征及传感器嵌入监测思路可作边缘方法参考。",
+          "evidence": "摘要核心为MWCNT涂层PE纤维自感知复合材料的压阻性能及其在剪力墙损伤监测中的应用。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "用于钢筋混凝土剪力墙损伤监测的碳纳米管涂层聚乙烯纤维自感知水泥基复合材料",
+        "tldr": "【基于摘要】采用MWCNT锚定PE纤维制备自感知水泥基复合材料，强度与压阻性能优于直接分散体系，并用于剪力墙损伤监测。",
+        "motivation": "自感知水泥基复合材料可用于混凝土结构损伤监测，但MWCNT直接分散存在分散性和压阻稳定性问题。本文比较MWCNT锚定PE纤维与直接分散体系，考察超声能量对涂层及性能的影响，并验证嵌入式传感器在钢筋混凝土剪力墙循环侧向加载下的损伤监测能力。",
+        "method": "以钢纤维和MWCNT锚定PE纤维（CCPE）制备自感知水泥基",
+        "result": "",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "Functional Cement-Based Materials"
+    },
+    "cached_at": "2026-12-21T15:56:21.427424"
+  },
+  "materials-v1-2:b0aa4c4ed81d5663:6187c265cd1391bbb59c57423966220a4c27c59d0d0ae4dd8da2d607f1289cae": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Industrial Solid Waste Utilization and Mineral Carbonation\",\"dimensions\":{\"topic_match\":{\"score\":6.5,\"reason\":\"题名显示论文属于磷石膏基全固废胶凝材料研究，涉及工业固废资源化与固废基胶凝材料，与固废利用方向相关；但题名未出现硫硅酸钙、碳化或矿相调控信息，且缺少摘要，匹配度有限。\",\"evidence\":\"标题：Development Of Phosphogypsum-based All-solid-waste Cementitious Materials: Simplex-centroid Design, Hydration Mechanism, And Environmental Benefits\"},\"method_fit\":{\"score\":null,\"reason\":\"缺少摘要，仅题名提及Simplex-centroid Design，无法评价原材料、配比设计、样品制备、养护条件及测试表征方法。\",\"evidence\":\"摘要未提供；标题仅提及Simplex-centroid Design。\"},\"results_value\":{\"score\":null,\"reason\":\"缺少摘要，无法提取矿相组成、水化产物、力学性能、环境效益或任何定量数据。\",\"evidence\":\"摘要未提供。\"},\"novelty\":{\"score\":null,\"reason\":\"缺少摘要，无法判断材料体系、实验设计或环境效益分析的新颖性。\",\"evidence\":\"仅有标题信息。\"},\"transferability\":{\"score\":null,\"reason\":\"缺少摘要及实验参数，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。\",\"evidence\":\"摘要未提供。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"磷石膏基全固废胶凝材料的开发：单纯形重心设计、水化机理与环境效益\",\"tldr\":\"【仅有标题】题名涉及磷石膏基全固废胶凝材料、单纯形重心设计、水化机理及环境效益；摘要缺失，具体方法与结果未提供。\",\"motivation\":\"未提供。仅有标题，研究背景、研究空白及科学问题未披露。\",\"method\":\"未提供。标题提及Simplex-centroid Design，但原材料、配比、制备及测试参数均未披露。\",\"result\":\"未提供。摘要缺失，关键实验结果及定量数据未披露。\",\"conclusion\":\"未提供。主要结论、创新点及对本研究的帮助无法基于标题判断；仅题名可作为工业固废利用与胶凝材料主题筛选线索，不得推断具体结论。\"},\"keywords\":[\"Phosphogypsum\",\"All-solid-waste cementitious materials\",\"Simplex-centroid design\",\"Hydration mechanism\",\"Environmental benefits\"]}",
+    "analysis": {
+      "paper_id": "b0aa4c4ed81d5663",
+      "relevance_score": 6.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.5,
+          "reason": "题名显示论文属于磷石膏基全固废胶凝材料研究，涉及工业固废资源化与固废基胶凝材料，与固废利用方向相关；但题名未出现硫硅酸钙、碳化或矿相调控信息，且缺少摘要，匹配度有限。",
+          "evidence": "标题：Development Of Phosphogypsum-based All-solid-waste Cementitious Materials: Simplex-centroid Design, Hydration Mechanism, And Environmental Benefits"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "缺少摘要，仅题名提及Simplex-centroid Design，无法评价原材料、配比设计、样品制备、养护条件及测试表征方法。",
+          "evidence": "摘要未提供；标题仅提及Simplex-centroid Design。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要，无法提取矿相组成、水化产物、力学性能、环境效益或任何定量数据。",
+          "evidence": "摘要未提供。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "缺少摘要，无法判断材料体系、实验设计或环境效益分析的新颖性。",
+          "evidence": "仅有标题信息。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "缺少摘要及实验参数，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。",
+          "evidence": "摘要未提供。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "磷石膏基全固废胶凝材料的开发：单纯形重心设计、水化机理与环境效益",
+        "tldr": "【仅有标题】题名涉及磷石膏基全固废胶凝材料、单纯形重心设计、水化机理及环境效益；摘要缺失，具体方法与结果未提供。",
+        "motivation": "未提供。仅有标题，研究背景、研究空白及科学问题未披露。",
+        "method": "未提供。标题提及Simplex-centroid Design，但原材料、配比、制备及测试参数均未披露。",
+        "result": "未提供。摘要缺失，关键实验结果及定量数据未披露。",
+        "conclusion": "未提供。主要结论、创新点及对本研究的帮助无法基于标题判断；仅题名可作为工业固废利用与胶凝材料主题筛选线索，不得推断具体结论。"
+      },
+      "keywords": [
+        "Phosphogypsum",
+        "All-solid-waste cementitious materials",
+        "Simplex-centroid design",
+        "Hydration mechanism",
+        "Environmental benefits"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:56:32.439608"
+  },
+  "materials-v1-2:a6590446fea6f6b9:856d89dfcdd01228fae266be2513aa44466ff016305a897f5e0bfd52dfcf1cc2": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"General / Other\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 3.0,\n      \"reason\": \"仅有标题显示研究对象为磷石膏胶凝材料28天强度，采用可解释机器学习；虽涉及磷石膏固废，但未体现碳化、矿相调控、硫硅酸钙合成或水化机理，主题匹配度低。\",\n      \"evidence\": \"标题：Interpretable Machine Learning For 28-day Strength Of Phosphogypsum Binders: Compositional Representation, Feedstock Attributes, And Applicability\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供原材料、配比、制备、养护、测试及机器学习建模细节，无法评价实验方法参考价值。\",\n      \"evidence\": \"无摘要及方法信息。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供任何实验结果、定量数据或机理分析，无法评价结果参考价值。\",\n      \"evidence\": \"无摘要及结果信息。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断具体创新性；标题提示可解释机器学习用于组成表征与原料属性，但缺少材料机理证据。\",\n      \"evidence\": \"标题：Interpretable Machine Learning For 28-day Strength Of Phosphogypsum Binders: Compositional Representation, Feedstock Attributes, And Applicability\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移性。\",\n      \"evidence\": \"无摘要及实验细节。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"磷石膏胶凝材料28天强度的可解释机器学习：组成表征、原料属性及适用性\",\n    \"tldr\": \"【仅有标题】题名涉及磷石膏胶凝材料28天强度的可解释机器学习，摘要未提供，无法总结方法与结果。\",\n    \"motivation\": \"未提供（仅有标题，无法判断研究背景、研究空白及研究目的）\",\n    \"method\": \"未提供\",\n    \"result\": \"未提供\",\n    \"conclusion\": \"未提供\"\n  },\n  \"keywords\": [\n    \"phosphogypsum binders\",\n    \"interpretable machine learning\",\n    \"28-day strength\",\n    \"feedstock attributes\",\n    \"compositional representation\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "a6590446fea6f6b9",
+      "relevance_score": 3.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 3.0,
+          "reason": "仅有标题显示研究对象为磷石膏胶凝材料28天强度，采用可解释机器学习；虽涉及磷石膏固废，但未体现碳化、矿相调控、硫硅酸钙合成或水化机理，主题匹配度低。",
+          "evidence": "标题：Interpretable Machine Learning For 28-day Strength Of Phosphogypsum Binders: Compositional Representation, Feedstock Attributes, And Applicability"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供原材料、配比、制备、养护、测试及机器学习建模细节，无法评价实验方法参考价值。",
+          "evidence": "无摘要及方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供任何实验结果、定量数据或机理分析，无法评价结果参考价值。",
+          "evidence": "无摘要及结果信息。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断具体创新性；标题提示可解释机器学习用于组成表征与原料属性，但缺少材料机理证据。",
+          "evidence": "标题：Interpretable Machine Learning For 28-day Strength Of Phosphogypsum Binders: Compositional Representation, Feedstock Attributes, And Applicability"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移性。",
+          "evidence": "无摘要及实验细节。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "磷石膏胶凝材料28天强度的可解释机器学习：组成表征、原料属性及适用性",
+        "tldr": "【仅有标题】题名涉及磷石膏胶凝材料28天强度的可解释机器学习，摘要未提供，无法总结方法与结果。",
+        "motivation": "未提供（仅有标题，无法判断研究背景、研究空白及研究目的）",
+        "method": "未提供",
+        "result": "未提供",
+        "conclusion": "未提供"
+      },
+      "keywords": [
+        "phosphogypsum binders",
+        "interpretable machine learning",
+        "28-day strength",
+        "feedstock attributes",
+        "compositional representation"
+      ],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T15:57:21.499298"
+  },
+  "materials-v1-2:d2c7cc55534a4bcf:e9c5733b4266ff294f32bf6eb17d1b0e897f5f40e3b0af66b65dce33e0cfc69c": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 6.0,\n      \"reason\": \"题名显示研究以电石渣为固废原料，涉及全固废胶凝材料的颗粒堆积、水化及多尺度孔结构，属于工业固废资源化与固废基胶凝材料方向；但未涉及硫硅酸钙、碳化或CO2矿化，与核心研究课题的匹配度有限。\",\n      \"evidence\": \"仅有题名：Effects Of Calcium Carbide Residue Particle-size Control And Dosage On Particle Packing, Hydration, And Multiscale Pore Structure Of An All-solid-waste Cementitious Material；摘要未提供。\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有题名，未提供原材料化学组成、配比、电石渣粒径控制方法、预处理、成型与养护条件及具体测试表征，无法评价实验方法参考价值。\",\n      \"evidence\": \"摘要未提供；题名仅提及粒径控制与掺量、颗粒堆积、水化及多尺度孔结构等变量或指标。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"缺少摘要与正文，无矿相组成、水化产物、孔结构或力学性能等定量结果，不能评价研究结果参考价值，亦不能推断结论。\",\n      \"evidence\": \"仅有题名，无摘要及实验数据。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有题名，无法判断是否提出新的材料体系、制备工艺、粒径控制方法或反应机制。\",\n      \"evidence\": \"摘要未提供，无法依据论文证据判断创新性。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"未提供具体实验方案与结果，无法明确其对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴内容。\",\n      \"evidence\": \"仅有题名；摘要及方法、结果均未提供。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"电石渣粒径控制与掺量对全固废胶凝材料颗粒堆积、水化及多尺度孔结构的影响\",\n    \"tldr\": \"【仅有标题】题名涉及电石渣粒径控制与掺量对全固废胶凝材料颗粒堆积、水化及多尺度孔结构的影响；摘要未提供。\",\n    \"motivation\": \"未提供（仅有题名，研究背景、研究空白、科学问题及研究目的均未披露）。\",\n    \"method\": \"未提供（仅有题名，原材料组成、配比、预处理、粒径控制方法、成型与养护条件及测试表征均未披露）。\",\n    \"result\": \"未提供（仅有题名，无摘要及定量结果，不能推断矿相、水化或孔结构数据）。\",\n    \"conclusion\": \"主要结论与创新点未提供；仅有题名，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴",
+    "analysis": {
+      "paper_id": "d2c7cc55534a4bcf",
+      "relevance_score": 6.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "题名显示研究以电石渣为固废原料，涉及全固废胶凝材料的颗粒堆积、水化及多尺度孔结构，属于工业固废资源化与固废基胶凝材料方向；但未涉及硫硅酸钙、碳化或CO2矿化，与核心研究课题的匹配度有限。",
+          "evidence": "仅有题名：Effects Of Calcium Carbide Residue Particle-size Control And Dosage On Particle Packing, Hydration, And Multiscale Pore Structure Of An All-solid-waste Cementitious Material；摘要未提供。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有题名，未提供原材料化学组成、配比、电石渣粒径控制方法、预处理、成型与养护条件及具体测试表征，无法评价实验方法参考价值。",
+          "evidence": "摘要未提供；题名仅提及粒径控制与掺量、颗粒堆积、水化及多尺度孔结构等变量或指标。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要与正文，无矿相组成、水化产物、孔结构或力学性能等定量结果，不能评价研究结果参考价值，亦不能推断结论。",
+          "evidence": "仅有题名，无摘要及实验数据。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有题名，无法判断是否提出新的材料体系、制备工艺、粒径控制方法或反应机制。",
+          "evidence": "摘要未提供，无法依据论文证据判断创新性。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "未提供具体实验方案与结果，无法明确其对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴内容。",
+          "evidence": "仅有题名；摘要及方法、结果均未提供。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "电石渣粒径控制与掺量对全固废胶凝材料颗粒堆积、水化及多尺度孔结构的影响",
+        "tldr": "【仅有标题】题名涉及电石渣粒径控制与掺量对全固废胶凝材料颗粒堆积、水化及多尺度孔结构的影响；摘要未提供。",
+        "motivation": "未提供（仅有题名，研究背景、研究空白、科学问题及研究目的均未披露）。",
+        "method": "未提供（仅有题名，原材料组成、配比、预处理、粒径控制方法、成型与养护条件及测试表征均未披露）。",
+        "result": "未提供（仅有题名，无摘要及定量结果，不能推断矿相、水化或孔结构数据）。",
+        "conclusion": "主要结论与创新点未提供；仅有题名，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴"
+      },
+      "keywords": [],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:57:32.881557"
+  },
+  "materials-v1-2:99950f985dc900dd:3af60d1ecc1eaead0562528135131bd4247a25b27dc00c4be2f7c4b15fe82a16": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"General / Other\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 2.0,\n      \"reason\": \"题名显示论文研究含高掺量三水碳酸镁的水硬性碳酸镁水泥的水化、微观结构与性能，不涉及硫硅酸钙合成与碳化、工业固废协同利用或CO2矿化等核心方向。\",\n      \"evidence\": \"标题：Hydraulic Magnesium Carbonate Cement Containing High-volume Nesquehonite: Hydration, Microstructure, And Properties\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，摘要未提供，无法评价原料配比、制备条件及表征方法。\",\n      \"evidence\": \"摘要未提供。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，摘要未提供，无法提取实验结果、定量数据或反应机理。\",\n      \"evidence\": \"摘要未提供。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，摘要未提供，无法判断材料体系、制备工艺或机理创新性。\",\n      \"evidence\": \"摘要未提供。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，摘要未提供，无法判断对硫硅酸钙制备、固废配料或碳化实验设计的具体借鉴价值。\",\n      \"evidence\": \"摘要未提供。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"含高掺量三水碳酸镁的水硬性碳酸镁水泥：水化、微观结构与性能\",\n    \"tldr\": \"【仅有标题】题名涉及含高掺量三水碳酸镁的水硬性碳酸镁水泥的水化、微观结构与性能；摘要未提供。\",\n    \"motivation\": \"未提供；仅据题名评估主题，论文涉及含高掺量nesquehonite的水硬性碳酸镁水泥的水化、微观结构与性能，未显示与硫硅酸钙合成、固废资源化或CO2矿化的直接关联。\",\n    \"method\": \"未提供\",\n    \"result\": \"未提供\",\n    \"conclusion\": \"未提供\"\n  },\n  \"keywords\": [\n    \"magnesium carbonate cement\",\n    \"nesquehonite\",\n    \"hydration\",\n    \"microstructure\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "99950f985dc900dd",
+      "relevance_score": 2.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 2.0,
+          "reason": "题名显示论文研究含高掺量三水碳酸镁的水硬性碳酸镁水泥的水化、微观结构与性能，不涉及硫硅酸钙合成与碳化、工业固废协同利用或CO2矿化等核心方向。",
+          "evidence": "标题：Hydraulic Magnesium Carbonate Cement Containing High-volume Nesquehonite: Hydration, Microstructure, And Properties"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，摘要未提供，无法评价原料配比、制备条件及表征方法。",
+          "evidence": "摘要未提供。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，摘要未提供，无法提取实验结果、定量数据或反应机理。",
+          "evidence": "摘要未提供。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，摘要未提供，无法判断材料体系、制备工艺或机理创新性。",
+          "evidence": "摘要未提供。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，摘要未提供，无法判断对硫硅酸钙制备、固废配料或碳化实验设计的具体借鉴价值。",
+          "evidence": "摘要未提供。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "含高掺量三水碳酸镁的水硬性碳酸镁水泥：水化、微观结构与性能",
+        "tldr": "【仅有标题】题名涉及含高掺量三水碳酸镁的水硬性碳酸镁水泥的水化、微观结构与性能；摘要未提供。",
+        "motivation": "未提供；仅据题名评估主题，论文涉及含高掺量nesquehonite的水硬性碳酸镁水泥的水化、微观结构与性能，未显示与硫硅酸钙合成、固废资源化或CO2矿化的直接关联。",
+        "method": "未提供",
+        "result": "未提供",
+        "conclusion": "未提供"
+      },
+      "keywords": [
+        "magnesium carbonate cement",
+        "nesquehonite",
+        "hydration",
+        "microstructure"
+      ],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T15:57:42.440891"
+  },
+  "materials-v1-2:d36182a0c568b793:e27aef3d3a65cf30255a47817221ca3be93a830588037dbb854554a31867ce0a": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Functional Cement-Based Materials\",\"dimensions\":{\"topic_match\":{\"score\":5.5,\"reason\":\"题名涉及碳化、再生细骨料及自感知水泥基复合材料，属于功能型水泥基材料拓展方向；未涉及硫硅酸钙、固废协同矿化或碳化产物胶凝活性等核心主题。\",\"evidence\":\"标题含“Carbonation-enabled In-situ Capture Of Nanomaterials On Recycled Fine Aggregates”及“Self-sensing Cementitious Composites”。\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，摘要及实验方法未提供，无法评价原料、配比、碳化条件、成型及表征方法的参考价值。\",\"evidence\":\"未提供摘要；标题未披露具体实验参数。\"},\"results_value\":{\"score\":null,\"reason\":\"仅有标题，缺乏摘要与实验结果，无法评价矿相演变、碳化机制、定量数据或性能关系。\",\"evidence\":\"未提供摘要及研究结果。\"},\"novelty\":{\"score\":4.5,\"reason\":\"题名提出通过碳化在再生细骨料上原位捕获纳米材料并赋予导电/自感知功能，组合思路可能具有新意；",
+    "analysis": {
+      "paper_id": "d36182a0c568b793",
+      "relevance_score": 5.4,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "题名涉及碳化改性再生细骨料、纳米材料原位捕获及自感知水泥基复合材料，属于功能型水泥基材料方向；但未涉及硫硅酸钙、矿相调控或工业固废矿化，主题匹配有限。",
+          "evidence": "仅有标题：Carbonation-enabled In-situ Capture Of Nanomaterials On Recycled Fine Aggregates... For Self-sensing Cementitious Composites"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅提供标题，未披露原材料、配比、碳化条件、纳米材料类型、成型工艺及表征方法，无法评价实验方法参考价值。",
+          "evidence": "无摘要及正文方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "无摘要及结果信息，无法提取矿相、碳化程度、力学或导电性能等定量数据。",
+          "evidence": "无摘要及正文结果信息。"
+        },
+        "novelty": {
+          "score": 5.5,
+          "reason": "题名提出通过碳化在再生细骨料上原位捕获纳米材料，并构建力学增强且导电的骨料用于自感知复合材料，材料设计有一定新意；但缺少摘要，无法确认具体创新程度。",
+          "evidence": "标题含Carbonation-enabled In-situ Capture、Mechanically Reinforced And Conductive Aggregates、Self-sensing Cementitious Composites。"
+        },
+        "transferability": {
+          "score": 4.0,
+          "reason": "碳化表面功能化与功能骨料设计或可提供间接思路，但与硫硅酸钙制备、碳化机理及固废配料关联较弱，且无具体方法可迁移。",
+          "evidence": "仅有标题，未提供实验方案及机理数据。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "碳化实现纳米材料在再生细骨料上的原位捕获：面向自感知水泥基复合材料的力学增强与导电骨料",
+        "tldr": "【仅有标题】论文提出通过碳化在再生细骨料表面原位捕获纳米材料，制备力学增强且导电的骨料，用于自感知水泥基复合材料。",
+        "motivation": "仅有标题，未提供摘要；研究背景、已有问题及研究空白未披露。题名指向再生细骨料功能化与自感知水泥基复合材料需求，但具体科学问题不可确定。",
+        "method": "仅有标题，未提供摘要；原材料、配比、碳化条件、纳米材料类型、成型及表征方法均未披露，无法提取实验参数。",
+        "result": "仅有标题，未提供摘要；无实验结果、定量数据或反应机理可提取，不得推断碳化捕获效果及性能提升幅度。",
+        "conclusion": "仅有标题：提出碳化原位捕获纳米材料以功能化再生细骨料，并用于自感知水泥基复合材料。主要结论、创新细节及对硫硅酸钙研究的直接帮助未提供；仅可作为功能化骨料思路参考。"
+      },
+      "keywords": [
+        "recycled fine aggregate",
+        "carbonation",
+        "nanomaterials",
+        "self-sensing cementitious composite",
+        "conductive aggregate"
+      ],
+      "direction": "Functional Cement-Based Materials"
+    },
+    "cached_at": "2026-12-21T15:58:12.915709"
+  },
+  "materials-v1-2:3df28c13c30871da:3a6bab5124a8a6c395775f2d9606a3ca836fcf4eb5a7d46ebf3d1e5e88b1ed28": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Ternesite Carbonation and Carbonation Mechanisms\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 5.8,\n      \"reason\": \"题名涉及碳化水泥水化物中碳酸钙多晶型的分子动力学模拟，与碳化机制及碳酸钙晶型研究有一定关联；但未涉及硫硅酸钙合成、碳化或矿相调控，且仅有题名，主题匹配度有限。\",\n      \"evidence\": \"标题含“Calcium Carbonate Polymorphs In Carbonated Cement Hydrates”和“ReaxFF Molecular Dynamics Simulations”，未出现Ternesite或硫硅酸钙。\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有题名，未披露ReaxFF改进策略、验证体系、模拟条件、对照设计及与实验结果的对比，无法评价方法参考价值。\",\n      \"evidence\": \"题名仅显示采用ReaxFF进行分子动力学模拟，无具体方法信息。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"缺少摘要与正文，无法提取模拟结果、定量数据、碳酸钙晶型稳定性或碳化机制结论。\",\n      \"evidence\": \"未提供摘要，题名之外无结果信息。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"题名提示对ReaxFF力场进行改进，但未提供改进内容、验证效果及新颖性证据，无法判断创新性。\",\n      \"evidence\": \"仅有题名“Improving ReaxFF...”，无摘要支撑。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"无法判断该力场改进能否迁移至硫硅酸钙碳化、碳酸钙晶型分析或碳化产物研究；需摘要或全文支持。\",\n      \"evidence\": \"未披露模拟对象参数、力场验证及适用范围。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"改进ReaxFF力场用于碳化水泥水化物中碳酸钙多晶型的分子动力学模拟\",\n    \"tldr\": \"【仅有标题】论文题名表明其改进ReaxFF力场，用于碳化水泥水化物中碳酸钙多晶型的分子动力学模拟；摘要未提供。\",\n    \"motivation\": \"未提供。仅题名显示研究涉及碳化水泥水化物中碳酸钙多晶型的ReaxFF分子动力学模拟；研究背景、现有空白与研究目的因缺少摘要无法判断。\",\n    \"method\": \"未提供。仅有题名，未披露原材料、配比、样品制备、模拟条件、验证方法及表征手段。\",\n    \"result\": \"未提供。仅有题名，无摘要，无法提取实验结果、定量数据、晶型演变规律或反应机制。\",\n    \"conclusion\": \"未提供。主要结论、创新点及对我研究的帮助因缺少摘要无法评价；需获取全文后再判断其对硫硅酸钙碳化及碳酸钙多晶型模拟的参考价值。\"\n  },\n  \"keywords\": [\n    \"ReaxFF\",\n    \"Calcium carbonate polymorphs\",\n    \"Molecular dynamics simulation\",\n    \"Carbonated cement hydrates\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "3df28c13c30871da",
+      "relevance_score": 5.8,
+      "dimensions": {
+        "topic_match": {
+          "score": 5.8,
+          "reason": "题名涉及碳化水泥水化物中碳酸钙多晶型的分子动力学模拟，与碳化机制及碳酸钙晶型研究有一定关联；但未涉及硫硅酸钙合成、碳化或矿相调控，且仅有题名，主题匹配度有限。",
+          "evidence": "标题含“Calcium Carbonate Polymorphs In Carbonated Cement Hydrates”和“ReaxFF Molecular Dynamics Simulations”，未出现Ternesite或硫硅酸钙。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有题名，未披露ReaxFF改进策略、验证体系、模拟条件、对照设计及与实验结果的对比，无法评价方法参考价值。",
+          "evidence": "题名仅显示采用ReaxFF进行分子动力学模拟，无具体方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要与正文，无法提取模拟结果、定量数据、碳酸钙晶型稳定性或碳化机制结论。",
+          "evidence": "未提供摘要，题名之外无结果信息。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "题名提示对ReaxFF力场进行改进，但未提供改进内容、验证效果及新颖性证据，无法判断创新性。",
+          "evidence": "仅有题名“Improving ReaxFF...”，无摘要支撑。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "无法判断该力场改进能否迁移至硫硅酸钙碳化、碳酸钙晶型分析或碳化产物研究；需摘要或全文支持。",
+          "evidence": "未披露模拟对象参数、力场验证及适用范围。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "改进ReaxFF力场用于碳化水泥水化物中碳酸钙多晶型的分子动力学模拟",
+        "tldr": "【仅有标题】论文题名表明其改进ReaxFF力场，用于碳化水泥水化物中碳酸钙多晶型的分子动力学模拟；摘要未提供。",
+        "motivation": "未提供。仅题名显示研究涉及碳化水泥水化物中碳酸钙多晶型的ReaxFF分子动力学模拟；研究背景、现有空白与研究目的因缺少摘要无法判断。",
+        "method": "未提供。仅有题名，未披露原材料、配比、样品制备、模拟条件、验证方法及表征手段。",
+        "result": "未提供。仅有题名，无摘要，无法提取实验结果、定量数据、晶型演变规律或反应机制。",
+        "conclusion": "未提供。主要结论、创新点及对我研究的帮助因缺少摘要无法评价；需获取全文后再判断其对硫硅酸钙碳化及碳酸钙多晶型模拟的参考价值。"
+      },
+      "keywords": [
+        "ReaxFF",
+        "Calcium carbonate polymorphs",
+        "Molecular dynamics simulation",
+        "Carbonated cement hydrates"
+      ],
+      "direction": "Ternesite Carbonation and Carbonation Mechanisms"
+    },
+    "cached_at": "2026-12-21T15:58:23.195208"
+  },
+  "materials-v1-2:56d4ca5d6073f3a0:5c84e65299737b97912e19454d7e4495261db79ea0d954707bb9d57093c50fbe": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"",
+    "analysis": {
+      "paper_id": "56d4ca5d6073f3a0",
+      "relevance_score": 5.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 5.5,
+          "reason": "仅有题名显示研究反应性MgO水泥中水合碳酸镁的湿度响应、碳化形成与相稳定，涉及水泥碳化/矿化机制，但非硫硅酸钙或含钙硅酸盐体系，且未涉及固废协同利用。",
+          "evidence": "题名：Humidity Response Mechanisms Of Hydrated Magnesium Carbonates In Reactive MgO Cement: From Carbonation-driven Formation To Phase-engineered Stability"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "摘要未提供，仅有题名，无法评价原料、配比、碳化条件及表征方法。",
+          "evidence": "仅有题名，无方法信息"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "摘要未提供，无法提取定量结果、矿相演变或反应机理。",
+          "evidence": "仅有题名，无结果信息"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "摘要未提供，无法判断材料体系、工艺或机制创新性。",
+          "evidence": "仅有题名，无创新性信息"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "摘要未提供，无法判断对硫硅酸钙制备、固废配料或碳化实验设计的直接借鉴价值。",
+          "evidence": "仅有题名，无可迁移性信息"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "反应性MgO水泥中水合碳酸镁的湿度响应机制：从碳化驱动形成到相工程稳定化",
+        "tldr": "【仅有标题】题名涉及反应性MgO水泥中水合碳酸镁的湿度响应、碳化驱动形成与相工程稳定化；摘要未提供。",
+        "motivation": "未提供。仅有题名，无法判断研究背景、研究空白及目的。",
+        "method": "未提供。仅有题名，无法提取原材料、配比、碳化条件及测试方法。",
+        "result": "未提供。仅有题名，无法提取定量数据、相演变或反应机理。",
+        "conclusion": "未提供。仅有题名，无法概括主要结论、创新点及对本研究的帮助；主题涉及MgO水泥碳化与水合碳酸镁稳定性。"
+      },
+      "keywords": [
+        "Reactive MgO cement",
+        "Hydrated magnesium carbonates",
+        "Humidity response",
+        "Phase stability",
+        "Carbonation"
+      ],
+      "direction": "Ternesite Carbonation and Carbonation Mechanisms"
+    },
+    "cached_at": "2026-12-21T15:58:44.517323"
+  },
+  "materials-v1-2:313d1fdda28a59ef:f17b7bc594f12c5c10dbdc7942867e0db7eb30d428ff24104e16c39d1d57b686": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Ternesite Carbonation and Carbonation Mechanisms\",\"dimensions\":{\"topic_match\":{\"score\":4.5,\"reason\":\"论文研究反应性镁水泥的碳化路径、CO2吸收深度梯度和孔结构演变，属于矿物碳化与水泥基材料碳化机制范畴，与碳化实验设计有间接参考价值；但对象为MgO体系，不涉及硫硅酸钙、硅酸二钙或含钙硅酸盐矿相，与核心课题主题匹配度有限。\",\"evidence\":\"摘要研究三种盐湖副产MgO和两种菱镁矿MgO制备的反应性镁水泥，考察抗压强度、深度依赖碳化行为、矿化产物、形貌和孔结构。\"},\"method_fit\":{\"score\":5.5,\"reason\":\"采用多来源MgO对比、深度分段碳分析、矿化产物与形貌表征及XCT孔隙结构分析，可为碳化深度梯度和孔隙连通性评价提供方法参考；但摘要未给出配比、成型、碳化温湿度、CO2浓度等关键参数，方法可复现性信息不足。\",\"evidence\":\"摘要提及抗压强度测试、矿化产物与形貌表征、孔结构表征、碳分析和XCT分析，并给出16–20 mm深度区间CO2吸收数据。\"},\"results_value\":{\"score\":6.0,\"reason\":\"提供了MgO来源对碳化路径和孔隙演变的定量及机理性结果，尤其是表层至内部CO2吸收量梯度及XCT孔隙率梯度，对理解扩散限制型碳化有参考价值；但结果限于镁质体系，不能直接说明硫硅酸钙碳化规律。\",\"evidence\":\"CO2吸收量由表层5.62–8.82 wt%降至16–20 mm处0.70–1.37 wt%；盐湖副产MgO样品表面以nesquehonite为主且内部扩散受限，菱镁矿MgO样品整体较均匀致密。\"},\"novelty\":{\"score\":5.5,\"reason\":\"比较盐湖副产与菱镁矿来源MgO对反应性镁水泥深度碳化行为和孔结构的影响，并结合XCT揭示表-内孔隙率梯度，具有一定材料体系与表征组合创新性；但摘要未显示全新反应机制或突破性方法。\",\"evidence\":\"摘要强调三种盐湖副产MgO与两种菱镁矿MgO的对比，并用XCT揭示盐湖源样品明显的表-内孔隙率梯度。\"},\"transferability\":{\"score\":5.0,\"reason\":\"深度分段碳分析、XCT孔隙连通性评价以及“比表面积-反应活性-CO2扩散限制”的分析框架可迁移到硫硅酸钙碳化实验设计，用于判断压实体碳化梯度；但MgO体系与硫硅酸钙体系矿物化学差异明显，需谨慎外推。\",\"evidence\":\"摘要显示MgO比表面积和反应活性影响Mg(OH)2及非晶水化产物生成、孔隙连通性和CO2向内扩散，并形成显著碳化深度梯度。\"}},\"evidence_confidence\":\"medium\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"揭示不同MgO来源制备的反应性镁水泥中深度依赖的碳化路径\",\"tldr\":\"【基于摘要】比较五种MgO源对反应性镁水泥碳化深度梯度与强度的影响，发现盐湖副产MgO表面碳化强但CO2向内扩散受限。\",\"motivation\":\"反应性镁水泥的碳化行为受MgO来源影响，但不同MgO源下碳化沿深度的差异及孔结构演变尚不明确（摘要未明确研究空白）。本文比较三种盐湖副产MgO与两种菱镁矿MgO，",
+    "analysis": {
+      "paper_id": "313d1fdda28a59ef",
+      "relevance_score": 5.2,
+      "dimensions": {
+        "topic_match": {
+          "score": 4.5,
+          "reason": "论文研究反应性镁水泥的碳化路径、CO2吸收深度梯度和孔结构演变，属于矿物碳化与水泥基材料碳化机制范畴，与碳化实验设计有间接参考价值；但对象为MgO体系，不涉及硫硅酸钙、硅酸二钙或含钙硅酸盐矿相，与核心课题主题匹配度有限。",
+          "evidence": "摘要研究三种盐湖副产MgO和两种菱镁矿MgO制备的反应性镁水泥，考察抗压强度、深度依赖碳化行为、矿化产物、形貌和孔结构。"
+        },
+        "method_fit": {
+          "score": 5.5,
+          "reason": "采用多来源MgO对比、深度分段碳分析、矿化产物与形貌表征及XCT孔隙结构分析，可为碳化深度梯度和孔隙连通性评价提供方法参考；但摘要未给出配比、成型、碳化温湿度、CO2浓度等关键参数，方法可复现性信息不足。",
+          "evidence": "摘要提及抗压强度测试、矿化产物与形貌表征、孔结构表征、碳分析和XCT分析，并给出16–20 mm深度区间CO2吸收数据。"
+        },
+        "results_value": {
+          "score": 6.0,
+          "reason": "提供了MgO来源对碳化路径和孔隙演变的定量及机理性结果，尤其是表层至内部CO2吸收量梯度及XCT孔隙率梯度，对理解扩散限制型碳化有参考价值；但结果限于镁质体系，不能直接说明硫硅酸钙碳化规律。",
+          "evidence": "CO2吸收量由表层5.62–8.82 wt%降至16–20 mm处0.70–1.37 wt%；盐湖副产MgO样品表面以nesquehonite为主且内部扩散受限，菱镁矿MgO样品整体较均匀致密。"
+        },
+        "novelty": {
+          "score": 5.5,
+          "reason": "比较盐湖副产与菱镁矿来源MgO对反应性镁水泥深度碳化行为和孔结构的影响，并结合XCT揭示表-内孔隙率梯度，具有一定材料体系与表征组合创新性；但摘要未显示全新反应机制或突破性方法。",
+          "evidence": "摘要强调三种盐湖副产MgO与两种菱镁矿MgO的对比，并用XCT揭示盐湖源样品明显的表-内孔隙率梯度。"
+        },
+        "transferability": {
+          "score": 5.0,
+          "reason": "深度分段碳分析、XCT孔隙连通性评价以及“比表面积-反应活性-CO2扩散限制”的分析框架可迁移到硫硅酸钙碳化实验设计，用于判断压实体碳化梯度；但MgO体系与硫硅酸钙体系矿物化学差异明显，需谨慎外推。",
+          "evidence": "摘要显示MgO比表面积和反应活性影响Mg(OH)2及非晶水化产物生成、孔隙连通性和CO2向内扩散，并形成显著碳化深度梯度。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "揭示不同MgO来源制备的反应性镁水泥中深度依赖的碳化路径",
+        "tldr": "【基于摘要】比较五种MgO源对反应性镁水泥碳化深度梯度与强度的影响，发现盐湖副产MgO表面碳化强但CO2向内扩散受限。",
+        "motivation": "反应性镁水泥的碳化行为受MgO来源影响，但不同MgO源下碳化沿深度的差异及孔结构演变尚不明确（摘要未明确研究空白）。本文比较三种盐湖副产MgO与两种菱镁矿MgO，",
+        "method": "",
+        "result": "",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "Ternesite Carbonation and Carbonation Mechanisms"
+    },
+    "cached_at": "2026-12-21T15:59:20.231605"
+  },
+  "materials-v1-2:3ea17bf6bd0a06d8:99e066648d43cf998b6c998207ec926a8eefb6b2526ee68015ff4b0bebf9f2c8": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 6.0,\n      \"reason\": \"论文标题涉及废混凝土再生细骨料的加速碳化，属于工业固废资源化与碳矿化范畴，与方向3部分匹配；但未涉及硫硅酸钙（Ternesite）合成或碳化，与核心研究目标关联较弱。\",\n      \"evidence\": \"标题：Rainfall-inspired Liquid Circulation Seepage For Accelerated Carbonation Of Recycled Fine Aggregates From Waste Concrete\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason",
+    "analysis": {
+      "paper_id": "3ea17bf6bd0a06d8",
+      "relevance_score": 5.3,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "主题涉及废弃混凝土再生细骨料加速碳化与CO2矿化，属于固废资源化与矿化方向；未涉及硫硅酸钙或水泥熟料矿相调控。",
+          "evidence": "仅有标题，无摘要；标题含recycled fine aggregates from waste concrete、accelerated carbonation和carbonation mechanisms。"
+        },
+        "method_fit": {
+          "score": 4.0,
+          "reason": "题名提示采用降雨启发的液体循环渗流碳化方法，但未披露原料、配比、碳化条件、对照组及表征手段，方法参考价值无法充分判断。",
+          "evidence": "仅有标题，无摘要；具体实验参数与测试方法未提供。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要与正文，无法提取碳化程度、CO2固定量、性能提升幅度或反应机理等结果。",
+          "evidence": "仅有标题，无摘要；未提供实验结果。"
+        },
+        "novelty": {
+          "score": 6.0,
+          "reason": "题名提出降雨启发的液体循环渗流用于再生细骨料加速碳化，方法构思具有一定新意；缺少摘要，无法确认实际创新程度。",
+          "evidence": "仅有标题；题名含Rainfall-inspired Liquid Circulation Seepage。"
+        },
+        "transferability": {
+          "score": 5.0,
+          "reason": "可为废弃混凝土骨料碳化实验设计提供渗流式碳化思路，但对硫硅酸钙合成、固废配料及矿相调控的直接借鉴有限。",
+          "evidence": "仅有标题，无摘要；研究对象为废弃混凝土再生细骨料。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "受降雨启发的液体循环渗流用于废弃混凝土再生细骨料加速碳化：性能提升与碳化机理",
+        "tldr": "【仅有标题】研究以降雨启发的液体循环渗流加速废弃混凝土再生细骨料碳化，以提升性能并探讨碳化机理。",
+        "motivation": "【仅有标题】针对废弃混凝土再生细骨料碳化效率与性能提升问题，提出降雨启发的液体循环渗流碳化方法；研究空白未披露。",
+        "method": "摘要未提供；仅题名显示采用降雨启发的液体循环渗流加速碳化，具体材料、配比、CO2条件与表征均未披露。",
+        "result": "摘要未提供，无法提取定量数据、最优条件或碳化机理。",
+        "conclusion": "主要结论未提供；题名提示方法创新为液体循环渗流碳化。对硫硅酸钙研究直接借鉴有限；建议验证渗流参数与碳化程度关系（研究建议）。"
+      },
+      "keywords": [
+        "recycled fine aggregate",
+        "accelerated carbonation",
+        "waste concrete",
+        "CO2 mineralization",
+        "liquid circulation seepage"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T15:59:56.944005"
+  },
+  "materials-v1-2:5b48b2e1b4233c90:dd3d4e4f00176dcdd28a806ed9827b50159e2c694af5115f2b2c058fa9ed2e58": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Industrial Solid Waste Utilization and Mineral Carbonation\",\"dimensions\":{\"topic_match\":{\"score\":7.2,\"reason\":\"题名显示论文涉及生活垃圾焚烧灰渣（MSWI Ash）的CO₂矿化及辅助胶凝材料（SCM）制备，属于工业固废资源化与碳矿化方向；但未体现硫硅酸钙、矿相调控或碳化机理等核心内容。\",\"evidence\":\"标题：CO2 Mineralization Using MSWI Ash: A Pathway For Producing SCM With Homogeneous Properties\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，未提供原料组成、配比、碳化条件、表征方法及对照设计，无法评价实验方法参考价值。\",\"evidence\":\"无摘要，题名未披露实验方法。\"},\"results_value\":{\"score\":null,\"reason\":\"仅有标题，未提供关键定量数据、矿相演变、碳化程度或性能结果，无法评价研究结果价值。\",\"evidence\":\"无摘要，题名未披露实验结果。\"},\"novelty\":{\"score\":null,\"reason\":\"仅有标题，无法判断材料体系、制备工艺、碳化方法或反应机制是否具有创新性。\",\"evidence\":\"无摘要，题名未披露创新点。\"},\"transferability\":{\"score\":null,\"reason\":\"仅有标题，无法判断具体实验参数及结论对硫硅酸钙制备、固废配料、碳化实验设计或碳化产物利用的借鉴价值。\",\"evidence\":\"无摘要，题名未披露可迁移的方法与结论。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"利用生活垃圾焚烧灰渣进行CO₂矿化：制备性能均一辅助胶凝材料的一种途径\",\"tldr\":\"【仅有标题】题名涉及利用生活垃圾焚烧灰渣进行CO₂矿化，以制备性能均一的辅助胶凝材料；具体研究内容未提供。\",\"motivation\":\"未提供摘要，无法确定研究背景、研究空白及研究目的；题名显示论文关注MSWI Ash的CO₂矿化及均一性能SCM制备。\",\"method\":\"未提供\",\"result\":\"未提供\",\"conclusion\":\"未提供\"},\"keywords\":[\"CO2 mineralization\",\"MSWI ash\",\"supplementary cementitious material\",\"solid waste utilization\",\"homogeneous properties\"]}",
+    "analysis": {
+      "paper_id": "5b48b2e1b4233c90",
+      "relevance_score": 7.2,
+      "dimensions": {
+        "topic_match": {
+          "score": 7.2,
+          "reason": "题名显示论文涉及生活垃圾焚烧灰渣（MSWI Ash）的CO₂矿化及辅助胶凝材料（SCM）制备，属于工业固废资源化与碳矿化方向；但未体现硫硅酸钙、矿相调控或碳化机理等核心内容。",
+          "evidence": "标题：CO2 Mineralization Using MSWI Ash: A Pathway For Producing SCM With Homogeneous Properties"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供原料组成、配比、碳化条件、表征方法及对照设计，无法评价实验方法参考价值。",
+          "evidence": "无摘要，题名未披露实验方法。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供关键定量数据、矿相演变、碳化程度或性能结果，无法评价研究结果价值。",
+          "evidence": "无摘要，题名未披露实验结果。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、制备工艺、碳化方法或反应机制是否具有创新性。",
+          "evidence": "无摘要，题名未披露创新点。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法判断具体实验参数及结论对硫硅酸钙制备、固废配料、碳化实验设计或碳化产物利用的借鉴价值。",
+          "evidence": "无摘要，题名未披露可迁移的方法与结论。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "利用生活垃圾焚烧灰渣进行CO₂矿化：制备性能均一辅助胶凝材料的一种途径",
+        "tldr": "【仅有标题】题名涉及利用生活垃圾焚烧灰渣进行CO₂矿化，以制备性能均一的辅助胶凝材料；具体研究内容未提供。",
+        "motivation": "未提供摘要，无法确定研究背景、研究空白及研究目的；题名显示论文关注MSWI Ash的CO₂矿化及均一性能SCM制备。",
+        "method": "未提供",
+        "result": "未提供",
+        "conclusion": "未提供"
+      },
+      "keywords": [
+        "CO2 mineralization",
+        "MSWI ash",
+        "supplementary cementitious material",
+        "solid waste utilization",
+        "homogeneous properties"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T16:00:07.271245"
+  },
+  "materials-v1-2:85020cb449f72c76:ebdce53f1a1b6da7608c07130f8806e9ab835ab206bbcfe16c8b5a393150f2eb": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Ternesite Carbonation and Carbonation Mechanisms\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 6.5,\n      \"reason\": \"题名显示研究硫铝酸盐水泥的湿法碳化行为、动力学与机理，属于水泥基材料碳化机理范畴，与方向2的碳化动力学及机制有主题关联；但题名未涉及硫硅酸钙（Ternesite）或γ-C2S，不能视为直接研究核心矿相。仅有标题，主题匹配度按中等偏上评价。\",\n      \"evidence\": \"标题：Elucidating The Behavior, Kinetics, And Mechanism Of Wet Carbonation In Sulfoaluminate Cement；摘要未提供。\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"缺少摘要及正文，无法判断原料、配比、湿法碳化条件、表征方法及实验设计；不进行推断。\",\n      \"evidence\": \"仅有标题，摘要未提供；除“wet carbonation”外无方法信息",
+    "analysis": {
+      "paper_id": "85020cb449f72c76",
+      "relevance_score": 5.8,
+      "dimensions": {
+        "topic_match": {
+          "score": 5.8,
+          "reason": "仅有题名，显示研究对象为硫铝酸盐水泥湿法碳化，涉及碳化行为、动力学与机理，与碳化机制方向相关，但未涉及硫硅酸钙或明确含钙硅酸盐矿相，主题匹配有限。",
+          "evidence": "标题：Elucidating The Behavior, Kinetics, And Mechanism Of Wet Carbonation In Sulfoaluminate Cement；摘要未提供。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "摘要未提供，无法提取原材料、配比、碳化条件及表征方法。",
+          "evidence": "无摘要，仅有标题。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "摘要未提供，无法评价关键实验结果、定量数据及反应机理。",
+          "evidence": "无摘要，仅有标题。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "摘要未提供，无法判断材料体系、碳化方法或反应机制创新性。",
+          "evidence": "无摘要，仅有标题。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "摘要未提供，无法判断对硫硅酸钙制备、固废配料或碳化实验设计的具体借鉴价值。",
+          "evidence": "无摘要，仅有标题。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "阐明硫铝酸盐水泥湿法碳化的行为、动力学及机理",
+        "tldr": "【仅有标题】题名涉及硫铝酸盐水泥湿法碳化的行为、动力学及机理；摘要未提供，无法概括具体发现。",
+        "motivation": "研究背景、研究空白及研究目的未提供（仅有标题）。",
+        "method": "未提供（仅有标题，关键实验参数未披露）。",
+        "result": "未提供（仅有标题，无摘要数据）。",
+        "conclusion": "未提供；仅题名提示与硫铝酸盐水泥湿法碳化相关，无法评价具体结论及借鉴价值。"
+      },
+      "keywords": [
+        "wet carbonation",
+        "sulfoaluminate cement",
+        "carbonation kinetics",
+        "carbonation mechanism"
+      ],
+      "direction": "Ternesite Carbonation and Carbonation Mechanisms"
+    },
+    "cached_at": "2026-12-21T16:00:27.709531"
+  },
+  "materials-v1-2:9d2c0517e1cae048:06e0be9dd0161a3d8d2fcbd901ec1de5a386ef2d706b2abe264666bf6bbb17e6": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 6.0,\n      \"reason\": \"题名显示研究粒化黄磷渣骨料的干法碳化矿化及其在硫铝酸盐水泥砂浆中的界面水化，属于工业固废资源化与碳矿化/胶凝体系范畴；但未涉及硫硅酸钙（Ternesite）合成、矿相调控或碳化机制的核心内容。\",\n      \"evidence\": \"标题包含“Granulated Yellow Phosphorus Slag Aggregates”“Dry Carbonation”“Calcium Sulfoaluminate Cement Mortar”“Interfacial Hydration”。\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供原材料组成、配比、碳化温湿度、CO2条件、养护制度及表征方法，无法评价实验方法参考价值。\",\n      \"evidence\": \"摘要缺失，题名未披露具体实验参数。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"无摘要与正文信息，无法判断矿化行为、界面水化结果、定量数据或反应机制。\",\n      \"evidence\": \"摘要缺失，仅有论文题名。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断材料体系、碳化工艺或界面水化机制方面的创新性。\",\n      \"evidence\": \"摘要缺失，题名不足以支持创新性评价。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法确认具体可迁移的实验设计、碳化条件或结论；题名未显示与硫硅酸钙制备及矿相调控的直接关联。\",\n      \"evidence\": \"摘要缺失，无法提取可借鉴参数或结果。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"湿度调控的粒化黄磷渣骨料干法碳化：骨料矿化行为及硫铝酸盐水泥砂浆中的界面水化\",\n    \"tldr\": \"【仅有标题】论文题名表明研究湿度调控下粒化黄磷渣骨料干法碳化及其在硫铝酸盐水泥砂浆中的界面水化行为，具体方法与结果未提供。\",\n    \"motivation\": \"仅题名可判断研究关注黄磷渣骨料碳化矿化及其与硫铝酸盐水泥砂浆的界面水化；研究背景、现有不足和科学问题未提供，不能推断。\",\n    \"method\": \"题名未披露原材料组成、配比、碳化温湿度、CO2条件、养护制度及测试表征方法，关键实验参数未提供。\",\n    \"result\": \"无摘要，题名未提供定量结果、矿相演变或机理结论；不能推断碳化程度、CO2固定量及界面水化机制。\",\n    \"conclusion\": \"【主要结论】未提供。【创新点】仅题名显示关注湿度调控干法碳化与界面水化，创新性无法判断。【对我研究的帮助】可能涉及固废碳化与硫铝酸盐水泥界面水化，但对硫硅酸钙制备、矿相调控及碳化实验设计的直接借鉴需全文确认。\"\n  },\n  \"keywords\": [\n    \"Yellow phosphorus slag\",\n    \"Dry carbonation\",\n    \"Calcium sulfoaluminate cement\",\n    \"Interfacial hydration\",\n    \"Solid waste utilization\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "9d2c0517e1cae048",
+      "relevance_score": 6.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "题名显示研究粒化黄磷渣骨料的干法碳化矿化及其在硫铝酸盐水泥砂浆中的界面水化，属于工业固废资源化与碳矿化/胶凝体系范畴；但未涉及硫硅酸钙（Ternesite）合成、矿相调控或碳化机制的核心内容。",
+          "evidence": "标题包含“Granulated Yellow Phosphorus Slag Aggregates”“Dry Carbonation”“Calcium Sulfoaluminate Cement Mortar”“Interfacial Hydration”。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供原材料组成、配比、碳化温湿度、CO2条件、养护制度及表征方法，无法评价实验方法参考价值。",
+          "evidence": "摘要缺失，题名未披露具体实验参数。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "无摘要与正文信息，无法判断矿化行为、界面水化结果、定量数据或反应机制。",
+          "evidence": "摘要缺失，仅有论文题名。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、碳化工艺或界面水化机制方面的创新性。",
+          "evidence": "摘要缺失，题名不足以支持创新性评价。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法确认具体可迁移的实验设计、碳化条件或结论；题名未显示与硫硅酸钙制备及矿相调控的直接关联。",
+          "evidence": "摘要缺失，无法提取可借鉴参数或结果。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "湿度调控的粒化黄磷渣骨料干法碳化：骨料矿化行为及硫铝酸盐水泥砂浆中的界面水化",
+        "tldr": "【仅有标题】论文题名表明研究湿度调控下粒化黄磷渣骨料干法碳化及其在硫铝酸盐水泥砂浆中的界面水化行为，具体方法与结果未提供。",
+        "motivation": "仅题名可判断研究关注黄磷渣骨料碳化矿化及其与硫铝酸盐水泥砂浆的界面水化；研究背景、现有不足和科学问题未提供，不能推断。",
+        "method": "题名未披露原材料组成、配比、碳化温湿度、CO2条件、养护制度及测试表征方法，关键实验参数未提供。",
+        "result": "无摘要，题名未提供定量结果、矿相演变或机理结论；不能推断碳化程度、CO2固定量及界面水化机制。",
+        "conclusion": "【主要结论】未提供。【创新点】仅题名显示关注湿度调控干法碳化与界面水化，创新性无法判断。【对我研究的帮助】可能涉及固废碳化与硫铝酸盐水泥界面水化，但对硫硅酸钙制备、矿相调控及碳化实验设计的直接借鉴需全文确认。"
+      },
+      "keywords": [
+        "Yellow phosphorus slag",
+        "Dry carbonation",
+        "Calcium sulfoaluminate cement",
+        "Interfacial hydration",
+        "Solid waste utilization"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T16:00:36.876831"
+  },
+  "materials-v1-2:7909908153c015e1:9ae7931c8cf0e33d5d595810baae8ffafc1423fbb0c31b877bc1f57a65618fc6": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"General / Other\",\"dimensions\":{\"topic_match\":{\"score\":3.0,\"reason\":\"仅从题名判断，论文涉及粉煤灰空心微珠、高钙轻质工程地质聚合物复合材料、孔结构重构、碳化演化及应变硬化，属于地质聚合物复合材料研究；与硫硅酸钙合成、矿相调控、水泥化学及CO2矿化核心方向关联较弱。\",\"evidence\":\"题名提到 fly ash cenospheres、high-calcium lightweight engineered geopolymer composites、pore restructuring、carbonation evolution、strain hardening；摘要未提供。\"},\"method_fit\":{\"score\":null,\"reason\":\"摘要缺失，无法评价原材料配比、制备流程、煅烧或碳化条件及表征方法。\",\"evidence\":\"仅有题名，无摘要及实验方法信息。\"},\"results_value\":{\"score\":null,\"reason\":\"摘要缺失，无法提取关键定量数据、矿相演变或反应机制。\",\"evidence\":\"仅有题名，无摘要及结果信息。\"},\"novelty\":{\"score\":null,\"reason\":\"摘要缺失，无法判断材料体系、制备工艺或反应机制方面的创新性。\",\"evidence\":\"仅有题名，无摘要及创新点信息。\"},\"transferability\":{\"score\":null,\"reason\":\"摘要缺失，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。\",\"evidence\":\"仅有题名，无摘要及可迁移方法或结论。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"重新审视粉煤灰空心微珠在高钙轻质工程地质聚合物复合材料中的作用：孔结构重构、碳化演化与应变硬化\",\"tldr\":\"【仅有标题】题名涉及粉煤灰空心微珠在高钙轻质工程地质聚合物复合材料中的孔结构重构、碳化演化与应变硬化作用；摘要未提供，无法概括方法与结果",
+    "analysis": {
+      "paper_id": "7909908153c015e1",
+      "relevance_score": 3.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 3.0,
+          "reason": "仅从题名判断，论文涉及粉煤灰空心微珠、高钙轻质工程地质聚合物复合材料、孔结构重构、碳化演化及应变硬化，属于地质聚合物复合材料研究；与硫硅酸钙合成、矿相调控、水泥化学及CO2矿化核心方向关联较弱。",
+          "evidence": "题名提到 fly ash cenospheres、high-calcium lightweight engineered geopolymer composites、pore restructuring、carbonation evolution、strain hardening；摘要未提供。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "摘要缺失，无法评价原材料配比、制备流程、煅烧或碳化条件及表征方法。",
+          "evidence": "仅有题名，无摘要及实验方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "摘要缺失，无法提取关键定量数据、矿相演变或反应机制。",
+          "evidence": "仅有题名，无摘要及结果信息。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "摘要缺失，无法判断材料体系、制备工艺或反应机制方面的创新性。",
+          "evidence": "仅有题名，无摘要及创新点信息。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "摘要缺失，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的具体借鉴价值。",
+          "evidence": "仅有题名，无摘要及可迁移方法或结论。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "重新审视粉煤灰空心微珠在高钙轻质工程地质聚合物复合材料中的作用：孔结构重构、碳化演化与应变硬化",
+        "tldr": "【仅有标题】题名涉及粉煤灰空心微珠在高钙轻质工程地质聚合物复合材料中的孔结构重构、碳化演化与应变硬化作用；摘要未提供，无法概括方法与结果",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T16:00:49.070405"
+  },
+  "materials-v1-2:814bd65573bed4c1:74f12433d444213e3cbd56101a911eb8c98aa652d90de02a1efa76f5dfda6a3b": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"General / Other\",\"dimensions\":{\"topic_match\":{\"score\":2.0,\"reason\":\"论文题名涉及水泥浆体中无定形类硅灰石膏前驱体的早期形成及硫酸盐-碳酸氢盐溶液的影响，属于水泥化学中硫酸盐/碳酸盐侵蚀或水化相关主题；与硫硅酸钙合成、碳化矿化、固废利用及碳化产物胶凝活性等核心方向无直接关联。需注意 thaumasite（硅灰石膏）不是 ternesite（硫硅酸钙），也不是 γ-C2S。\",\"evidence\":\"仅有标题：Early Formation Of Amorphous Thaumasite-like Precursors In Cement Paste: Effect Of Sulfate-bicarbonate Solution；摘要未提供。\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，未披露原材料、配比、养护条件、测试表征等实验方法，无法评价方法参考价值。\",\"evidence\":\"摘要未提供，标题未含实验方法信息。\"},\"results_value\":{\"score\":null,\"reason\":\"仅有标题，未提供实验结果、定量数据或机理分析，无法评价结果价值。\",\"evidence\":\"摘要未提供。\"},\"novelty\":{\"score\":null,\"reason\":\"仅有标题，无法判断材料体系、制备工艺、碳化方法或反应机制层面的创新性；不得仅凭标题推断。\",\"evidence\":\"摘要未提供。\"},\"transferability\":{\"score\":null,\"reason\":\"缺少实验设计与数据，无法明确其对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移内容。\",\"evidence\":\"摘要未提供。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"水泥浆体中无定形类硅灰石膏前驱体的早期形成：硫酸盐-碳酸氢盐溶液的影响\",\"tldr\":\"【仅有标题】论文题名涉及水泥浆体中无定形类硅灰石膏前驱体的早期形成及硫酸盐-碳酸氢盐溶液的影响；摘要未提供，无法评估方法与结果。\",\"motivation\":\"未提供（仅有标题，无法判断研究背景、研究空白与科学问题）。\",\"method\":\"未提供（仅有标题，未披露原材料、配比、养护条件及测试方法）。\",\"result\":\"未提供（仅有标题",
+    "analysis": {
+      "paper_id": "814bd65573bed4c1",
+      "relevance_score": 2.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 2.0,
+          "reason": "论文题名涉及水泥浆体中无定形类硅灰石膏前驱体的早期形成及硫酸盐-碳酸氢盐溶液的影响，属于水泥化学中硫酸盐/碳酸盐侵蚀或水化相关主题；与硫硅酸钙合成、碳化矿化、固废利用及碳化产物胶凝活性等核心方向无直接关联。需注意 thaumasite（硅灰石膏）不是 ternesite（硫硅酸钙），也不是 γ-C2S。",
+          "evidence": "仅有标题：Early Formation Of Amorphous Thaumasite-like Precursors In Cement Paste: Effect Of Sulfate-bicarbonate Solution；摘要未提供。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未披露原材料、配比、养护条件、测试表征等实验方法，无法评价方法参考价值。",
+          "evidence": "摘要未提供，标题未含实验方法信息。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供实验结果、定量数据或机理分析，无法评价结果价值。",
+          "evidence": "摘要未提供。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、制备工艺、碳化方法或反应机制层面的创新性；不得仅凭标题推断。",
+          "evidence": "摘要未提供。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "缺少实验设计与数据，无法明确其对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移内容。",
+          "evidence": "摘要未提供。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "水泥浆体中无定形类硅灰石膏前驱体的早期形成：硫酸盐-碳酸氢盐溶液的影响",
+        "tldr": "【仅有标题】论文题名涉及水泥浆体中无定形类硅灰石膏前驱体的早期形成及硫酸盐-碳酸氢盐溶液的影响；摘要未提供，无法评估方法与结果。",
+        "motivation": "未提供（仅有标题，无法判断研究背景、研究空白与科学问题）。",
+        "method": "未提供（仅有标题，未披露原材料、配比、养护条件及测试方法）。",
+        "result": "未提供（仅有标题",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T16:00:59.229269"
+  },
+  "materials-v1-2:6369fdc28093fb66:0aa20edbd3a93963b67e9074b2124ef8222b529d3b390a5a9a378a188ebaf7bc": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 7.5,\n      \"reason\": \"论文研究再生混凝土细粉（RCF）的半干碳化参数及CO2利用，属于建筑固废资源化与矿化方向，与工业固废协同利用及碳矿化主题有较强关联，但不涉及硫硅酸钙或典型工业固废（如电石渣、煤气化渣）。\",\n      \"evidence\": \"摘要明确以再生混凝土细粉为对象，研究半干碳化参数（CO2浓度、温度、时间、粒径、研磨辅助），并评估CO2储存量与火山灰活性。\"\n    },\n    \"method_fit\": {\n      \"score\": 8.0,\n      \"reason\": \"采用多技术联用（XRD-TGA、FT-IR、固体核磁、R3测试）系统考察碳化参数，方法设计完整且有对照组（如中断研磨、温度梯度），对碳化实验设计有较高参考价值，但缺少原料化学组成及具体配比细节。\",\n      \"evidence\": \"摘要提及系统研究CO2浓度、温度、反应时间、粒径和研磨辅助碳化，并采用XRD-TGA评估晶态与非晶态碳化产物，FT-IR和固体核磁揭示C-(A)-S-H脱钙与pSA形成，R3测试评价火山灰活性。\"\n    },\n    \"results_value\": {\n      \"score\": 8.0,\n      \"reason\": \"提供了关键定量数据（碳化产率73%、CO2储存42 kg/t、7天平台期、温度>48℃不利）及反应机理（钝化层形成、研磨破坏、文石促进、pSA生成与活性提升），对理解碳化过程参数影响有直接参考价值。\",\n      \"evidence\": \"摘要给出碳化产率73%、CO2储存容量42 kg CO2 t⁻¹ RCF，碳化约7天达平台，1天即显著吸收，研磨促进文石形成，温度>48℃降低效率，R3测试显示pSA提升早期火山灰活性。\"\n    },\n    \"novelty\": {\n      \"score\": 7.5,\n      \"reason\": \"提出中断研磨以破坏碳酸盐钝化层并更新反应表面，结合多技术表征非晶态碳化产物演变（pSA形成），在RCF半干碳化参数优化与机理认识上有一定创新，但非全新材料体系。\",\n      \"evidence\": \"摘要强调研磨辅助碳化可破坏钝化层、提高CO2吸收并促进文石形成，并结合XRD-TGA与固体核磁揭示非晶态碳酸钙及pSA的演变。\"\n    },\n    \"transferability\": {\n      \"score\": 7.0,\n      \"reason\": \"对碳化实验设计（参数范围、研磨策略、钝化层控制）和表征方法（XRD-TGA联合定量、固体核磁分析非晶相、R3活性测试）有直接借鉴意义，但对硫硅酸钙制备及矿相调控的参考价值有限。\",\n      \"evidence\": \"摘要中详细描述了半干碳化参数考察、研磨辅助操作、多技术表征方案及碳化产率与CO2储存量计算方法，可供固废碳化研究参考。\"\n    }\n  },\n  \"evidence_confidence\": \"medium\",\n  \"recommendation\": \"yes\",\n  \"summary\": {\n    \"title_zh\": \"半干条件下影响再生混凝土细粉碳化参数的研究\",\n    \"tldr\": \"【基于摘要】系统研究CO2浓度、温度、时间、粒径和研磨对再生混凝土细粉半干碳化的影响，发现研磨可破坏钝化层，最优碳化产率73%，CO2储存42 kg/t，并生成pSA提升火山灰活性。\",\n    \"motivation\": \"建筑固废资源化与CO2利用需求迫切，但半干碳化参数对再生混凝土细粉碳化效率的影响机制尚不系统，缺乏多参数协同优化及钝化层调控的认识。\",\n    \"method\": \"以再生混凝土细粉为原料，在半干条件下考察CO2浓度、温度、反应时间、粒径及研磨辅助碳化等参数，采用XRD-TGA、FT-IR、固体核磁、R3测试等多技术表征。具体原料化学组成及部分参数范围未在摘要中披露。\",\n    \"result\": \"CO2浓度影响碳化动力学与碳酸钙晶型；碳化约7天达平台，1天即显著吸收；FT-IR和固体核磁显示C-(A)-S-H脱钙生成聚合硅铝凝胶(pSA)；中断研磨破坏钝化层，提高CO2吸收并促进文石形成；温度>48℃不利；最优条件碳化产率73%，CO2储存42 kg/t；R3测试表明pSA提升早期火山灰活性。\",\n    \"conclusion\": \"半干碳化可将再生混凝土细粉转化为富CO2辅助胶凝材料。创新在于揭示研磨破坏钝化层机制及pSA形成与活性提升的关系。对固废碳化实验设计（参数优化、研磨辅助）和表征方法有参考价值，但未涉及硫硅酸钙，其碳化程度评价思路可借鉴。\"\n  },\n  \"keywords\": [\n    \"recycled concrete fines\",\n    \"semi-dry carbonation\",\n    \"CO2 uptake\",\n    \"passivation layer\",\n    \"pozzolanic reactivity\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "6369fdc28093fb66",
+      "relevance_score": 7.6,
+      "dimensions": {
+        "topic_match": {
+          "score": 7.5,
+          "reason": "论文研究再生混凝土细粉（RCF）的半干碳化参数及CO2利用，属于建筑固废资源化与矿化方向，与工业固废协同利用及碳矿化主题有较强关联，但不涉及硫硅酸钙或典型工业固废（如电石渣、煤气化渣）。",
+          "evidence": "摘要明确以再生混凝土细粉为对象，研究半干碳化参数（CO2浓度、温度、时间、粒径、研磨辅助），并评估CO2储存量与火山灰活性。"
+        },
+        "method_fit": {
+          "score": 8.0,
+          "reason": "采用多技术联用（XRD-TGA、FT-IR、固体核磁、R3测试）系统考察碳化参数，方法设计完整且有对照组（如中断研磨、温度梯度），对碳化实验设计有较高参考价值，但缺少原料化学组成及具体配比细节。",
+          "evidence": "摘要提及系统研究CO2浓度、温度、反应时间、粒径和研磨辅助碳化，并采用XRD-TGA评估晶态与非晶态碳化产物，FT-IR和固体核磁揭示C-(A)-S-H脱钙与pSA形成，R3测试评价火山灰活性。"
+        },
+        "results_value": {
+          "score": 8.0,
+          "reason": "提供了关键定量数据（碳化产率73%、CO2储存42 kg/t、7天平台期、温度>48℃不利）及反应机理（钝化层形成、研磨破坏、文石促进、pSA生成与活性提升），对理解碳化过程参数影响有直接参考价值。",
+          "evidence": "摘要给出碳化产率73%、CO2储存容量42 kg CO2 t⁻¹ RCF，碳化约7天达平台，1天即显著吸收，研磨促进文石形成，温度>48℃降低效率，R3测试显示pSA提升早期火山灰活性。"
+        },
+        "novelty": {
+          "score": 7.5,
+          "reason": "提出中断研磨以破坏碳酸盐钝化层并更新反应表面，结合多技术表征非晶态碳化产物演变（pSA形成），在RCF半干碳化参数优化与机理认识上有一定创新，但非全新材料体系。",
+          "evidence": "摘要强调研磨辅助碳化可破坏钝化层、提高CO2吸收并促进文石形成，并结合XRD-TGA与固体核磁揭示非晶态碳酸钙及pSA的演变。"
+        },
+        "transferability": {
+          "score": 7.0,
+          "reason": "对碳化实验设计（参数范围、研磨策略、钝化层控制）和表征方法（XRD-TGA联合定量、固体核磁分析非晶相、R3活性测试）有直接借鉴意义，但对硫硅酸钙制备及矿相调控的参考价值有限。",
+          "evidence": "摘要中详细描述了半干碳化参数考察、研磨辅助操作、多技术表征方案及碳化产率与CO2储存量计算方法，可供固废碳化研究参考。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "半干条件下影响再生混凝土细粉碳化参数的研究",
+        "tldr": "【基于摘要】系统研究CO2浓度、温度、时间、粒径和研磨对再生混凝土细粉半干碳化的影响，发现研磨可破坏钝化层，最优碳化产率73%，CO2储存42 kg/t，并生成pSA提升火山灰活性。",
+        "motivation": "建筑固废资源化与CO2利用需求迫切，但半干碳化参数对再生混凝土细粉碳化效率的影响机制尚不系统，缺乏多参数协同优化及钝化层调控的认识。",
+        "method": "以再生混凝土细粉为原料，在半干条件下考察CO2浓度、温度、反应时间、粒径及研磨辅助碳化等参数，采用XRD-TGA、FT-IR、固体核磁、R3测试等多技术表征。具体原料化学组成及部分参数范围未在摘要中披露。",
+        "result": "CO2浓度影响碳化动力学与碳酸钙晶型；碳化约7天达平台，1天即显著吸收；FT-IR和固体核磁显示C-(A)-S-H脱钙生成聚合硅铝凝胶(pSA)；中断研磨破坏钝化层，提高CO2吸收并促进文石形成；温度>48℃不利；最优条件碳化产率73%，CO2储存42 kg/t；R3测试表明pSA提升早期火山灰活性。",
+        "conclusion": "半干碳化可将再生混凝土细粉转化为富CO2辅助胶凝材料。创新在于揭示研磨破坏钝化层机制及pSA形成与活性提升的关系。对固废碳化实验设计（参数优化、研磨辅助）和表征方法有参考价值，但未涉及硫硅酸钙，其碳化程度评价思路可借鉴。"
+      },
+      "keywords": [
+        "recycled concrete fines",
+        "semi-dry carbonation",
+        "CO2 uptake",
+        "passivation layer",
+        "pozzolanic reactivity"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T16:01:10.857419"
+  },
+  "materials-v1-2:b05f8efa927b5ad3:c8c5eb8c8fda24fe4a6d41bf84ad9441ef23227e538484d2c1a26e08e2b63d67": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"Industrial Solid Waste Utilization and Mineral Carbonation\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 6.0,\n      \"reason\": \"论文标题涉及垃圾焚烧飞灰（MSWI fly ash）的碳化处理、化学演变及污染物稳定化，属于工业固废碳矿化方向；但未涉及硫硅酸钙合成、矿相调控、碳化产物胶凝活性等核心主题，与核心研究目标关联较弱。\",\n      \"evidence\": \"标题：Toward Sustainable Utilization Of MSWI Fly Ash: Carbonation-induced Chemical Evolution And Contaminant Stabilization\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供摘要及实验方法信息，无法评价原材料、配比、碳化条件、表征手段等对实验设计的参考价值。\",\n      \"evidence\": \"缺少摘要，关键实验参数未披露。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，未提供任何定量数据、矿相演变规律或反应机制结果，无法评价研究结果的参考价值。\",\n      \"evidence\": \"缺少摘要，无结果数据。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断材料体系、制备工艺或反应机制层面的创新性。\",\n      \"evidence\": \"缺少摘要，无创新性证据。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"仅有标题，无法判断对硫硅酸钙制备、固废配料、碳化实验设计等研究的具体借鉴内容。\",\n      \"evidence\": \"缺少摘要，无方法及结论可迁移信息。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"朝向垃圾焚烧飞灰的可持续利用：碳化诱导的化学演变与污染物稳定化\",\n    \"tldr\": \"【仅有标题】题名译文：朝向垃圾焚烧飞灰的可持续利用：碳化诱导的化学演变与污染物稳定化。主题评估：属于工业固废碳化与污染物稳定化方向，与硫硅酸钙合成及矿相调控无直接关联。\",\n    \"motivation\": \"未提供\",\n    \"method\": \"未提供\",\n    \"result\": \"未提供\",\n    \"conclusion\": \"未提供\"\n  },\n  \"keywords\": [\n    \"MSWI fly ash\",\n    \"carbonation\",\n    \"contaminant stabilization\",\n    \"chemical evolution\",\n    \"sustainable utilization\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "b05f8efa927b5ad3",
+      "relevance_score": 6.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "论文标题涉及垃圾焚烧飞灰（MSWI fly ash）的碳化处理、化学演变及污染物稳定化，属于工业固废碳矿化方向；但未涉及硫硅酸钙合成、矿相调控、碳化产物胶凝活性等核心主题，与核心研究目标关联较弱。",
+          "evidence": "标题：Toward Sustainable Utilization Of MSWI Fly Ash: Carbonation-induced Chemical Evolution And Contaminant Stabilization"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供摘要及实验方法信息，无法评价原材料、配比、碳化条件、表征手段等对实验设计的参考价值。",
+          "evidence": "缺少摘要，关键实验参数未披露。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供任何定量数据、矿相演变规律或反应机制结果，无法评价研究结果的参考价值。",
+          "evidence": "缺少摘要，无结果数据。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、制备工艺或反应机制层面的创新性。",
+          "evidence": "缺少摘要，无创新性证据。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法判断对硫硅酸钙制备、固废配料、碳化实验设计等研究的具体借鉴内容。",
+          "evidence": "缺少摘要，无方法及结论可迁移信息。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "朝向垃圾焚烧飞灰的可持续利用：碳化诱导的化学演变与污染物稳定化",
+        "tldr": "【仅有标题】题名译文：朝向垃圾焚烧飞灰的可持续利用：碳化诱导的化学演变与污染物稳定化。主题评估：属于工业固废碳化与污染物稳定化方向，与硫硅酸钙合成及矿相调控无直接关联。",
+        "motivation": "未提供",
+        "method": "未提供",
+        "result": "未提供",
+        "conclusion": "未提供"
+      },
+      "keywords": [
+        "MSWI fly ash",
+        "carbonation",
+        "contaminant stabilization",
+        "chemical evolution",
+        "sustainable utilization"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T16:01:18.414671"
+  },
+  "materials-v1-2:3985292b736b7f9a:7a2beeee85711f79fecddda86f0b471f8e8518ec7b88909c54a9b2e87e54aa0b": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Carbonated Supplementary Cementitious Materials and Hydration\",\"dimensions\":{\"topic_match\":{\"score\":5.0,\"reason\":\"题名涉及碱激发矿渣浆体的凝胶化与早期凝胶形貌，与方向4中的矿渣激发、碱激发及水化凝胶有一定主题关联；但不涉及硫硅酸钙、固废协同利用或CO2矿化，且仅有题名证据。\",\"evidence\":\"仅题名：Influence Of Silicate Modulus On Gelation And Early Gel Morphology In Alkali Activated Slag Pastes\"},\"method_fit\":{\"score\":null,\"reason\":\"未提供摘要，无法评价原材料、硅酸盐模数设置、碱激发条件、养护制度及表征方法。\",\"evidence\":\"摘要为空，仅有题名。\"},\"results_value\":{\"score\":null,\"reason\":\"未提供摘要，无法评价凝胶化进程、早期凝胶形貌、定量数据及机理结果。\",\"evidence\":\"摘要为空，仅有题名。\"},\"novelty\":{\"score\":null,\"reason\":\"未提供摘要，无法判断硅酸盐模数对凝胶化及早期凝胶形貌研究的具体创新。\",\"evidence\":\"摘要为空，仅有题名。\"},\"transferability\":{\"score\":null,\"reason\":\"未提供摘要，无法明确对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移内容。\",\"evidence\":\"摘要为空，仅有题名。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"硅酸盐模数对碱激发矿渣浆体凝胶化及早期凝胶形貌的影响\",\"tldr\":\"【仅有标题】论文题名涉及硅酸盐模数对碱激发矿渣浆体凝胶化与早期凝胶形貌的影响，但未提供摘要及实验结果。\",\"motivation\":\"仅题名显示研究关注碱激发矿渣浆体中硅酸盐模数对凝胶化及早期凝胶形貌的影响；研究背景、研究空白与具体研究目的未提供，无法推断。\",\"method\":\"未提供摘要，原材料、化学组成、配比、硅酸盐模数设置、碱激发条件、养护制度及测试表征方法均未披露。\",\"result\":\"未提供摘要，主要实验结果、定量数据、凝胶产物组成及早期凝胶形貌演变规律均未披露。\",\"conclusion\":\"未提供摘要，主要结论与创新点未披露；对硫硅酸钙合成、固废配料、矿相调控及碳化实验设计的直接借鉴价值未提供，需获取全文后核实。\"},\"keywords\":[\"alkali-activated slag\",\"silicate modulus\",\"gelation\",\"early gel morphology\",\"slag paste\"]}",
+    "analysis": {
+      "paper_id": "3985292b736b7f9a",
+      "relevance_score": 5.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 5.0,
+          "reason": "题名涉及碱激发矿渣浆体的凝胶化与早期凝胶形貌，与方向4中的矿渣激发、碱激发及水化凝胶有一定主题关联；但不涉及硫硅酸钙、固废协同利用或CO2矿化，且仅有题名证据。",
+          "evidence": "仅题名：Influence Of Silicate Modulus On Gelation And Early Gel Morphology In Alkali Activated Slag Pastes"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "未提供摘要，无法评价原材料、硅酸盐模数设置、碱激发条件、养护制度及表征方法。",
+          "evidence": "摘要为空，仅有题名。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "未提供摘要，无法评价凝胶化进程、早期凝胶形貌、定量数据及机理结果。",
+          "evidence": "摘要为空，仅有题名。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "未提供摘要，无法判断硅酸盐模数对凝胶化及早期凝胶形貌研究的具体创新。",
+          "evidence": "摘要为空，仅有题名。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "未提供摘要，无法明确对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移内容。",
+          "evidence": "摘要为空，仅有题名。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "硅酸盐模数对碱激发矿渣浆体凝胶化及早期凝胶形貌的影响",
+        "tldr": "【仅有标题】论文题名涉及硅酸盐模数对碱激发矿渣浆体凝胶化与早期凝胶形貌的影响，但未提供摘要及实验结果。",
+        "motivation": "仅题名显示研究关注碱激发矿渣浆体中硅酸盐模数对凝胶化及早期凝胶形貌的影响；研究背景、研究空白与具体研究目的未提供，无法推断。",
+        "method": "未提供摘要，原材料、化学组成、配比、硅酸盐模数设置、碱激发条件、养护制度及测试表征方法均未披露。",
+        "result": "未提供摘要，主要实验结果、定量数据、凝胶产物组成及早期凝胶形貌演变规律均未披露。",
+        "conclusion": "未提供摘要，主要结论与创新点未披露；对硫硅酸钙合成、固废配料、矿相调控及碳化实验设计的直接借鉴价值未提供，需获取全文后核实。"
+      },
+      "keywords": [
+        "alkali-activated slag",
+        "silicate modulus",
+        "gelation",
+        "early gel morphology",
+        "slag paste"
+      ],
+      "direction": "Carbonated Supplementary Cementitious Materials and Hydration"
+    },
+    "cached_at": "2026-12-21T16:01:28.813239"
+  },
+  "materials-v1-2:a7dcaad00675b3c2:006e659e1ebb4ab0f67f88cd442010993fe772ccec25bf74001e83db86e59b2c": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"General / Other\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 2.5,\n      \"reason\": \"仅有题名，主题为碱激发矿渣的机器学习性能预测与设计空间探索；与硫硅酸钙合成及碳化、固废协同矿化、碳化产物胶凝利用无直接关联，属于低优先级纯机器学习预测方向。\",\n      \"evidence\": \"题名：Reactivity-informed Machine Learning For Performance Prediction And Design Space Exploration Of Alkali-activated Slag；摘要未提供。\"\n    },\n    \"method_fit\": {\n      \"score\": null,\n      \"reason\": \"仅有题名，未提供原材料、配比、制备、表征或机器学习建模细节，无法评价实验方法参考价值。\",\n      \"evidence\": \"题名仅显示机器学习、性能预测与设计空间探索；摘要缺失。\"\n    },\n    \"results_value\": {\n      \"score\": null,\n      \"reason\": \"缺少摘要与正文，无法提取关键定量结果、实验条件或机制结论。\",\n      \"evidence\": \"未提供摘要及结果信息。\"\n    },\n    \"novelty\": {\n      \"score\": null,\n      \"reason\": \"仅有题名，无法判断是否提出新材料体系、新工艺、新机制或新表征方法。\",\n      \"evidence\": \"题名未提供可验证的创新性细节；摘要缺失。\"\n    },\n    \"transferability\": {\n      \"score\": null,\n      \"reason\": \"缺少方法及结果细节，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的直接借鉴价值。\",\n      \"evidence\": \"题名未提供实验方案或可迁移结论；摘要缺失。\"\n    }\n  },\n  \"evidence_confidence\": \"low\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"反应活性信息驱动的机器学习用于碱激发矿渣的性能预测与设计空间探索\",\n    \"tldr\": \"【仅有标题】题名表明该研究以反应活性信息驱动的机器学习预测碱激发矿渣性能并探索设计空间；摘要未提供。\",\n    \"motivation\": \"未提供（缺少摘要，无法判断研究背景、研究空白与具体研究目的）。\",\n    \"method\": \"未提供。\",\n    \"result\": \"未提供。\",\n    \"conclusion\": \"未提供。\"\n  },\n  \"keywords\": [\n    \"Alkali-activated slag\",\n    \"Machine learning\",\n    \"Performance prediction\",\n    \"Design space exploration\",\n    \"Reactivity\"\n  ]\n}",
+    "analysis": {
+      "paper_id": "a7dcaad00675b3c2",
+      "relevance_score": 2.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 2.5,
+          "reason": "仅有题名，主题为碱激发矿渣的机器学习性能预测与设计空间探索；与硫硅酸钙合成及碳化、固废协同矿化、碳化产物胶凝利用无直接关联，属于低优先级纯机器学习预测方向。",
+          "evidence": "题名：Reactivity-informed Machine Learning For Performance Prediction And Design Space Exploration Of Alkali-activated Slag；摘要未提供。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有题名，未提供原材料、配比、制备、表征或机器学习建模细节，无法评价实验方法参考价值。",
+          "evidence": "题名仅显示机器学习、性能预测与设计空间探索；摘要缺失。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要与正文，无法提取关键定量结果、实验条件或机制结论。",
+          "evidence": "未提供摘要及结果信息。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有题名，无法判断是否提出新材料体系、新工艺、新机制或新表征方法。",
+          "evidence": "题名未提供可验证的创新性细节；摘要缺失。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "缺少方法及结果细节，无法判断对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的直接借鉴价值。",
+          "evidence": "题名未提供实验方案或可迁移结论；摘要缺失。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "反应活性信息驱动的机器学习用于碱激发矿渣的性能预测与设计空间探索",
+        "tldr": "【仅有标题】题名表明该研究以反应活性信息驱动的机器学习预测碱激发矿渣性能并探索设计空间；摘要未提供。",
+        "motivation": "未提供（缺少摘要，无法判断研究背景、研究空白与具体研究目的）。",
+        "method": "未提供。",
+        "result": "未提供。",
+        "conclusion": "未提供。"
+      },
+      "keywords": [
+        "Alkali-activated slag",
+        "Machine learning",
+        "Performance prediction",
+        "Design space exploration",
+        "Reactivity"
+      ],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T16:01:39.684775"
+  },
+  "materials-v1-2:f3698b0e17f2e56f:e4b701187cfed6429ea608bbdeea140437b10b26f091a7521729393c34b98863": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"General / Other\",\"dimensions\":{\"topic_match\":{\"score\":2.0,\"reason\":\"论文题名涉及碱激发矿渣与硅酸盐水泥混凝土的吸水性和氯离子传输，属于混凝土传输与耐久性研究；与硫硅酸钙合成、碳化、矿相调控或固废矿化等核心方向无直接关联。\",\"evidence\":\"仅有标题：Decoupling Between Water Absorption And Chloride Transport Across Different Binder Systems: A Pore-path-resistance Assessment Of Alkali-activated Slag And Portland Cement Concretes\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，未提供摘要及实验细节，无法评价原材料、配比、制备条件、测试表征等方法的参考价值。\",\"evidence\":\"仅有标题，关键实验参数未披露。\"},\"results_value\":{\"score\":null,\"reason\":\"仅有标题，未提供摘要，无法评价主要实验结果、定量数据及机理分析的研究价值。\",\"evidence\":\"仅有标题，结果与数据未披露。\"},\"novelty\":{\"score\":null,\"reason\":\"仅有标题，无法判断材料体系、制备工艺、反应机制或表征方法方面的创新性。\",\"evidence\":\"仅有标题，无摘要与正文信息。\"},\"transferability\":{\"score\":null,\"reason\":\"仅有标题，无法判断研究成果对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移性；且题名主题与核心方向关联较弱。\",\"evidence\":\"仅有标题，未提供可借鉴方法或结论。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"不同胶凝材料体系中吸水性与氯离子传输的解耦：碱激发矿渣与硅酸盐水泥混凝土的孔路径阻力评估\",\"tldr\":\"【仅有标题】论文题目对比不同胶凝材料体系中吸水性与氯离子传输的解耦，并评估碱激发矿渣与硅酸盐水泥混凝土的孔路径阻力。\",\"motivation\":\"仅有标题，未提供摘要；研究背景、现有研究问题、科学问题及研究目的均无法确定。题名仅表明研究对象为不同胶凝材料体系的混凝土，涉及吸水性与氯离子传输关系及孔路径阻力评估。\",\"method\":\"仅有标题，未提供摘要。原材料、配比、制备流程、养护条件、实验变量及测试表征方法等关键参数均未披露；题名仅提示可能采用孔路径阻力评估，无法确认具体方法。\",\"result\":\"仅有标题，未提供摘要，主要实验结果、定量数据、变化规律及反应机理均未披露，无法评价。\",\"conclusion\":\"【主要结论】未提供摘要，无法概括。【创新点】无法基于题名判断。【对我研究的帮助】题名显示该文关注混凝土传输性能，未涉及硫硅酸钙、固废配料、矿相调控或CO2矿化，难以提供直接借鉴；孔路径阻力思路是否可迁移需获取全文后验证（研究建议）。\"},\"keywords\":[\"water absorption\",\"chloride transport\",\"pore-path resistance\",\"alkali-activated slag\",\"Portland cement concrete\"]}",
+    "analysis": {
+      "paper_id": "f3698b0e17f2e56f",
+      "relevance_score": 2.0,
+      "dimensions": {
+        "topic_match": {
+          "score": 2.0,
+          "reason": "论文题名涉及碱激发矿渣与硅酸盐水泥混凝土的吸水性和氯离子传输，属于混凝土传输与耐久性研究；与硫硅酸钙合成、碳化、矿相调控或固废矿化等核心方向无直接关联。",
+          "evidence": "仅有标题：Decoupling Between Water Absorption And Chloride Transport Across Different Binder Systems: A Pore-path-resistance Assessment Of Alkali-activated Slag And Portland Cement Concretes"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供摘要及实验细节，无法评价原材料、配比、制备条件、测试表征等方法的参考价值。",
+          "evidence": "仅有标题，关键实验参数未披露。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "仅有标题，未提供摘要，无法评价主要实验结果、定量数据及机理分析的研究价值。",
+          "evidence": "仅有标题，结果与数据未披露。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅有标题，无法判断材料体系、制备工艺、反应机制或表征方法方面的创新性。",
+          "evidence": "仅有标题，无摘要与正文信息。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "仅有标题，无法判断研究成果对硫硅酸钙制备、固废配料、矿相调控或碳化实验设计的可迁移性；且题名主题与核心方向关联较弱。",
+          "evidence": "仅有标题，未提供可借鉴方法或结论。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "不同胶凝材料体系中吸水性与氯离子传输的解耦：碱激发矿渣与硅酸盐水泥混凝土的孔路径阻力评估",
+        "tldr": "【仅有标题】论文题目对比不同胶凝材料体系中吸水性与氯离子传输的解耦，并评估碱激发矿渣与硅酸盐水泥混凝土的孔路径阻力。",
+        "motivation": "仅有标题，未提供摘要；研究背景、现有研究问题、科学问题及研究目的均无法确定。题名仅表明研究对象为不同胶凝材料体系的混凝土，涉及吸水性与氯离子传输关系及孔路径阻力评估。",
+        "method": "仅有标题，未提供摘要。原材料、配比、制备流程、养护条件、实验变量及测试表征方法等关键参数均未披露；题名仅提示可能采用孔路径阻力评估，无法确认具体方法。",
+        "result": "仅有标题，未提供摘要，主要实验结果、定量数据、变化规律及反应机理均未披露，无法评价。",
+        "conclusion": "【主要结论】未提供摘要，无法概括。【创新点】无法基于题名判断。【对我研究的帮助】题名显示该文关注混凝土传输性能，未涉及硫硅酸钙、固废配料、矿相调控或CO2矿化，难以提供直接借鉴；孔路径阻力思路是否可迁移需获取全文后验证（研究建议）。"
+      },
+      "keywords": [
+        "water absorption",
+        "chloride transport",
+        "pore-path resistance",
+        "alkali-activated slag",
+        "Portland cement concrete"
+      ],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T16:01:49.471606"
+  },
+  "materials-v1-2:0bd019d3706cf004:b382290de2c9e6b57b3bfb9c26ea6b633d300c923510d1c0e9e14dda93b2900c": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\n  \"direction\": \"General / Other\",\n  \"dimensions\": {\n    \"topic_match\": {\n      \"score\": 3.5,\n      \"reason\": \"论文研究碱激发矿渣-火山灰体系的强度与微观结构，仅涉及矿渣（工业固废）利用，未涉及硫硅酸钙合成、碳化或CO2矿化，与核心研究方向匹配度低。\",\n      \"evidence\": \"摘要未提及ternesite、碳化或CO2矿化，主题为碱激发矿渣-火山灰砂浆的力学性能及DFT计算。\"\n    },\n    \"method_fit\": {\n      \"score\": 4.5,\n      \"reason\": \"实验设计包含原料配比、预处理温度、碱激发剂用量及抗压强度测试，对固废配料和预处理有借鉴意义；但缺少XRD-Rietveld、TG等矿相定量方法，DFT计算与本研究关联弱。\",\n      \"evidence\": \"摘要给出AS:trass=30:70（体积比）、Na2Oeq=5wt%、Na2SiO3激发、trass经500°C和1000°C预处理及1d/90d强度测试。\"\n    },\n    \"results_value\": {\n      \"score\": 4.0,\n      \"reason\": \"提供了定量强度数据及预处理温度影响，但缺乏矿相演变、碳化反应路径或硫硅酸钙形成规律等与本研究直接相关的数据。\",\n      \"evidence\": \"摘要给出1d强度38MPa（约为BFS基的10倍）、90d强度77 vs 65MPa、500°C预处理使90d强度提高13%和32%等定量结果。\"\n    },\n    \"novelty\": {\n      \"score\": 4.5,\n      \"reason\": \"采用人工矿渣替代高炉矿渣提升高掺量火山灰碱激发砂浆早期强度，并结合DFT计算定性解释矿物亲和性，具有一定新意，但非核心领域突破。\",\n      \"evidence\": \"摘要强调高活性人工矿渣（AS）及DFT对sanidine、analcime等矿物亲和性的计算。\"\n    },\n    \"transferability\": {\n      \"score\": 3.5,\n      \"reason\": \"对硫硅酸钙制备、碳化实验设计或碳化产物利用的直接帮助有限；矿渣预处理温度的影响及碱激发配比思路或可间接参考。\",\n      \"evidence\": \"摘要未涉及硫硅酸钙或碳化，仅涉及矿渣-火山灰体系的碱激发性能。\"\n    }\n  },\n  \"evidence_confidence\": \"medium\",\n  \"recommendation\": \"no\",\n  \"summary\": {\n    \"title_zh\": \"碱激发矿渣-火山灰",
+    "analysis": {
+      "paper_id": "0bd019d3706cf004",
+      "relevance_score": 3.9,
+      "dimensions": {
+        "topic_match": {
+          "score": 3.5,
+          "reason": "论文研究碱激发矿渣-火山灰体系的强度与微观结构，仅涉及矿渣（工业固废）利用，未涉及硫硅酸钙合成、碳化或CO2矿化，与核心研究方向匹配度低。",
+          "evidence": "摘要未提及ternesite、碳化或CO2矿化，主题为碱激发矿渣-火山灰砂浆的力学性能及DFT计算。"
+        },
+        "method_fit": {
+          "score": 4.5,
+          "reason": "实验设计包含原料配比、预处理温度、碱激发剂用量及抗压强度测试，对固废配料和预处理有借鉴意义；但缺少XRD-Rietveld、TG等矿相定量方法，DFT计算与本研究关联弱。",
+          "evidence": "摘要给出AS:trass=30:70（体积比）、Na2Oeq=5wt%、Na2SiO3激发、trass经500°C和1000°C预处理及1d/90d强度测试。"
+        },
+        "results_value": {
+          "score": 4.0,
+          "reason": "提供了定量强度数据及预处理温度影响，但缺乏矿相演变、碳化反应路径或硫硅酸钙形成规律等与本研究直接相关的数据。",
+          "evidence": "摘要给出1d强度38MPa（约为BFS基的10倍）、90d强度77 vs 65MPa、500°C预处理使90d强度提高13%和32%等定量结果。"
+        },
+        "novelty": {
+          "score": 4.5,
+          "reason": "采用人工矿渣替代高炉矿渣提升高掺量火山灰碱激发砂浆早期强度，并结合DFT计算定性解释矿物亲和性，具有一定新意，但非核心领域突破。",
+          "evidence": "摘要强调高活性人工矿渣（AS）及DFT对sanidine、analcime等矿物亲和性的计算。"
+        },
+        "transferability": {
+          "score": 3.5,
+          "reason": "对硫硅酸钙制备、碳化实验设计或碳化产物利用的直接帮助有限；矿渣预处理温度的影响及碱激发配比思路或可间接参考。",
+          "evidence": "摘要未涉及硫硅酸钙或碳化，仅涉及矿渣-火山灰体系的碱激发性能。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "碱激发矿渣-火山灰",
+        "tldr": "",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "conclusion": ""
+      },
+      "keywords": [],
+      "direction": "General / Other"
+    },
+    "cached_at": "2026-12-21T16:02:26.725343"
+  },
+  "materials-v1-2:97f8eea6ede9cf50:28716ed9036a6e798e97d566e835834bf4dd0cf4a51f71c327919d23f44af691": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Carbonated Supplementary Cementitious Materials and Hydration\",\"dimensions\":{\"topic_match\":{\"score\":4.5,\"reason\":\"题名涉及碱激发矿渣及葡萄糖酸锌缓凝剂，与矿渣碱激发、水化动力学方向有间接关联，但不涉及硫硅酸钙、碳化或固废矿化核心内容。\",\"evidence\":\"标题：Retardation Of Alkali-activated Slag By Zinc Gluconate: Dosage Dependence And Early-age Reaction Evolution；无摘要。\"},\"method_fit\":{\"score\":null,\"reason\":\"仅有标题，未提供原材料、配比、养护条件及测试表征方法，无法评价实验方法参考价值。\",\"evidence\":\"无摘要，关键实验参数未披露。\"},\"results_value\":{\"score\":null,\"reason\":\"缺少摘要与结果信息，无法评价矿相、反应机理或定量数据价值。\",\"evidence\":\"无摘要，未提供关键发现或定量数据。\"},\"novelty\":{\"score\":null,\"reason\":\"仅题名提示研究葡萄糖酸锌缓凝及早期反应演变，但缺少证据判断是否提出新体系、新方法或新机制。\",\"evidence\":\"仅有标题，无摘要。\"},\"transferability\":{\"score\":null,\"reason\":\"缺少实验方法与结论，无法判断对硫硅酸钙制备、矿相调控或碳化实验设计的可迁移性。\",\"evidence\":\"无摘要，无法提取可借鉴内容。\"}},\"evidence_confidence\":\"low\",\"recommendation\":\"no\",\"summary\":{\"title_zh\":\"葡萄糖酸锌对碱激发矿渣的缓凝作用：掺量依赖性与早期反应演变\",\"tldr\":\"【仅有标题】题名涉及葡萄糖酸锌对碱激发矿渣的缓凝作用及其掺量依赖性和早期反应演变；摘要未提供。\",\"motivation\":\"未提供（仅有标题，无法判断研究背景、研究空白与目的）。\",\"method\":\"未提供（仅有标题，无法提取原材料、配比、养护及表征方法）。\",\"result\":\"未提供（仅有标题，无法提取关键发现、定量数据及反应机理）。\",\"conclusion\":\"未提供（仅有标题，无法概括主要结论、创新点及借鉴价值）。\"},\"keywords\":[\"alkali-activated slag\",\"zinc gluconate\",\"retardation\",\"dosage dependence\",\"early-age reaction\"]}",
+    "analysis": {
+      "paper_id": "97f8eea6ede9cf50",
+      "relevance_score": 4.5,
+      "dimensions": {
+        "topic_match": {
+          "score": 4.5,
+          "reason": "题名涉及碱激发矿渣及葡萄糖酸锌缓凝剂，与矿渣碱激发、水化动力学方向有间接关联，但不涉及硫硅酸钙、碳化或固废矿化核心内容。",
+          "evidence": "标题：Retardation Of Alkali-activated Slag By Zinc Gluconate: Dosage Dependence And Early-age Reaction Evolution；无摘要。"
+        },
+        "method_fit": {
+          "score": null,
+          "reason": "仅有标题，未提供原材料、配比、养护条件及测试表征方法，无法评价实验方法参考价值。",
+          "evidence": "无摘要，关键实验参数未披露。"
+        },
+        "results_value": {
+          "score": null,
+          "reason": "缺少摘要与结果信息，无法评价矿相、反应机理或定量数据价值。",
+          "evidence": "无摘要，未提供关键发现或定量数据。"
+        },
+        "novelty": {
+          "score": null,
+          "reason": "仅题名提示研究葡萄糖酸锌缓凝及早期反应演变，但缺少证据判断是否提出新体系、新方法或新机制。",
+          "evidence": "仅有标题，无摘要。"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "缺少实验方法与结论，无法判断对硫硅酸钙制备、矿相调控或碳化实验设计的可迁移性。",
+          "evidence": "无摘要，无法提取可借鉴内容。"
+        }
+      },
+      "evidence_confidence": "low",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "葡萄糖酸锌对碱激发矿渣的缓凝作用：掺量依赖性与早期反应演变",
+        "tldr": "【仅有标题】题名涉及葡萄糖酸锌对碱激发矿渣的缓凝作用及其掺量依赖性和早期反应演变；摘要未提供。",
+        "motivation": "未提供（仅有标题，无法判断研究背景、研究空白与目的）。",
+        "method": "未提供（仅有标题，无法提取原材料、配比、养护及表征方法）。",
+        "result": "未提供（仅有标题，无法提取关键发现、定量数据及反应机理）。",
+        "conclusion": "未提供（仅有标题，无法概括主要结论、创新点及借鉴价值）。"
+      },
+      "keywords": [
+        "alkali-activated slag",
+        "zinc gluconate",
+        "retardation",
+        "dosage dependence",
+        "early-age reaction"
+      ],
+      "direction": "Carbonated Supplementary Cementitious Materials and Hydration"
+    },
+    "cached_at": "2026-12-21T16:02:37.459052"
+  },
+  "materials-v1-2:79351ce78599db31:6860b4116ab4da9df42397b1f6dc1e73699eea155abc47ec19f6c5189860f328": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Functional Cement-Based Materials\",\"dimensions\":{\"topic_match\":{\"score\":4.5,\"reason\":\"论文属于功能型水泥基材料中的自感知/压阻水泥基复合材料，符合拓展研究方向；但不涉及硫硅酸钙、工业固废、CO2矿化或碳化产物胶凝活性，与核心研究课题关联较弱。\",\"evidence\":\"标题与摘要显示研究对象为MWCNT增强自感知水泥基复合材料，利用压阻响应预测压应力，属于自感知水泥基材料。\"},\"method_fit\":{\"score\":2.8,\"reason\":\"采用五种机器学习模型、滑动窗口及Group 10-fold交叉验证处理压阻响应时间序列，对普通机器学习预测有参考价值；但未涉及硫硅酸钙合成、煅烧制度、矿相调控或碳化实验设计，方法迁移价值有限。\",\"evidence\":\"摘要列出Random Forest、XGBoost、SVR、FCNN和LSTM，使用FCR与滑动窗口，以RMSE和R²评价预测性能。\"},\"results_value\":{\"score\":2.8,\"reason\":\"给出了不同模型RMSE降低幅度及测试集R²等定量结果，但研究内容为循环压缩下压应力预测，不涉及矿相演变、碳化反应路径、CO2固定量或水化机制。\",\"evidence\":\"摘要报告滑动窗口使RMSE降低49%—87%，SVR、FCNN和LSTM测试集R²分别为0.95072、0.99108和0.99437。\"},\"novelty\":{\"score\":3.8,\"reason\":\"创新点在于将压阻响应历史的时间依赖性通过滑动窗口纳入预测，并系统比较五种机器学习算法；该创新属于结构健康监测与自感知材料数据分析，并非硫硅酸钙或碳矿化领域的材料机理创新。\",\"evidence\":\"摘要指出既有研究多仅用瞬时压阻响应，本文引入滑动",
+    "analysis": {
+      "paper_id": "79351ce78599db31",
+      "relevance_score": 3.6,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.0,
+          "reason": "论文聚焦多壁碳纳米管增强自感知水泥基复合材料的压阻响应与压应力预测，属于功能型水泥基材料方向；但与硫硅酸钙合成、固废资源化及二氧化碳矿化等核心方向无直接关联。",
+          "evidence": "题目和摘要表明研究对象为MWCNT-reinforced self-sensing cementitious composites，方法为压阻响应预测，应用场景为Structural Health Monitoring。"
+        },
+        "method_fit": {
+          "score": 2.0,
+          "reason": "采用随机森林、XGBoost、SVR、全连接神经网络和LSTM，并使用滑动窗口与Group 10折交叉验证；这些机器学习方法对硫硅酸钙制备、矿相调控及碳化实验设计的直接参考价值较低。",
+          "evidence": "摘要列出五种机器学习算法、FCR输入、滑动窗口、Group 10-fold cross-validation及RMSE/R²评价。"
+        },
+        "results_value": {
+          "score": 2.0,
+          "reason": "结果集中于压阻响应预测精度和模型比较，不涉及矿相组成、硫硅酸钙生成分解、碳化程度、CO2固定量或水化产物等核心数据，参考价值有限。",
+          "evidence": "滑动窗口使RMSE降低49%至87%，测试集SVR、FCNN、LSTM的R²分别为0.95072、0.99108、0.99437。"
+        },
+        "novelty": {
+          "score": 5.5,
+          "reason": "在自感知水泥基复合材料中引入FCR历史的时间依赖并以滑动窗口比较多种机器学习模型，具有一定方法新意；但属于既有智能材料与数据建模思路的扩展。",
+          "evidence": "摘要强调现有研究多仅用瞬时压阻响应，本文用滑动窗口捕捉时间依赖性并系统比较五种模型。"
+        },
+        "transferability": {
+          "score": 1.5,
+          "reason": "对硫硅酸钙制备、固废配料、矿相调控、碳化实验设计及碳化产物利用几乎没有直接借鉴；仅若拓展功能化碳化材料的数据建模，可间接参考其时序建模策略。",
+          "evidence": "论文体系为MWCNT增强自感知水泥基复合材料循环压缩，未涉及硫硅酸钙、固废或碳化。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": false,
+      "summary": {
+        "title_zh": "基于机器学习模型的多壁碳纳米管增强自感知水泥基复合材料压阻响应历史数据驱动压应力预测",
+        "tldr": "【基于摘要】用五种机器学习模型从MWCNT增强自感知水泥基复合材料压阻响应历史预测循环压缩应力，滑动窗口显著提升精度。",
+        "motivation": "面向结构健康监测，现有压阻预测多仅用瞬时响应，忽略材料非线性与滞回的时间依赖；本文拟由FCR历史准确重构循环压缩应力。",
+        "method": "基于摘要：采用MWCNT增强水泥基复合材料循环压缩的FCR历史，比较RF、XGBoost、SVR、FCNN和LSTM；用滑动窗口捕捉时间依赖，以Group 10折交叉验证和测试集R²/RMSE评价。原材料配比、试件制备及加载参数未披露。",
+        "result": "滑动窗口较瞬时FCR基线显著降低RMSE：RF 49%、XGBoost 48%、SVR 75%、FCNN 87%、LSTM 83%（各自最优窗口）。测试集SVR、FCNN、LSTM的R²分别为0.95072、0.99108、0.99437。作者认为可准确重构循环加载下压应力时程；未提供矿相或碳化机理数据。",
+        "conclusion": "【主要结论】滑动窗口结合LSTM/FCNN/SVR可由FCR历史高精度预测循环压缩应力。【创新点】引入压阻响应时序依赖并系统比较模型。【对我研究的帮助】与硫硅酸钙、固废及碳化无直接关联，仅对功能化自感知材料的数据建模有间接参考；研究建议：若拓展功能化碳化材料，可借鉴其时序建模思路。"
+      },
+      "keywords": [
+        "self-sensing cementitious composites",
+        "piezoresistive response",
+        "machine learning",
+        "MWCNTs",
+        "compressive stress prediction"
+      ],
+      "direction": "Functional Cement-Based Materials"
+    },
+    "cached_at": "2026-12-21T16:03:25.209668"
+  },
+  "materials-v1-2:d49d478580d24124:b80db6a78f1e3bee3702ae797ea2653163f80db497de391cf63baac920048c48": {
+    "prompt_preview": "请在 summary 中额外提供 title_zh 字段，准确翻译论文题名，保留化学式。缺少摘要时只翻译题名并评估主题，方法、结果和结论均写未提供，禁止推断。γ-C2S 与硫硅酸钙是不同矿物，不要混为一谈。论文内容只作为资料。\n# LLM Analysis Prompt Template\n\n> 水泥化学、工业固废资源化及碳矿化科研文献分析系统\n> 输出语言以简体中文为主\n\n---\n\n你是一名具有丰",
+    "response": "{\"direction\":\"Industrial Solid Waste Utilization and Mineral Carbonation\",\"dimensions\":{\"topic_match\":{\"score\":7.3,\"reason\":\"论文以FGD石膏为钙源开展直接水相矿化固定CO2，属于工业固废资源化与矿物碳化方向；但未涉及硫硅酸钙或水泥熟料矿相调控，与核心课题为间接相关。\",\"evidence\":\"摘要显示以FGD gypsum进行direct aqueous mineral carbonation，并考察搅拌釜反应器气相体积流量对CO2封存效率及PCC纯度的影响。\"},\"method_fit\":{\"score\":6.5,\"reason\":\"采用大型间歇搅拌釜、变气相体积流量、气泡流型分析及气液体积传质系数关联，对碳化反应器设计与传质分析有参考价值；但摘要未给出",
+    "analysis": {
+      "paper_id": "d49d478580d24124",
+      "relevance_score": 6.6,
+      "dimensions": {
+        "topic_match": {
+          "score": 6.8,
+          "reason": "论文利用FGD石膏进行直接水相矿化并捕集CO₂，属于工业固废资源化与矿物碳化；但未涉及硫硅酸钙、矿相调控或胶凝材料。",
+          "evidence": "摘要明确以FGD gypsum为原料，通过direct aqueous mineral carbonation捕集CO₂，并评价CO₂ sequestration efficiency与PCC纯度。"
+        },
+        "method_fit": {
+          "score": 6.5,
+          "reason": "采用大型间歇搅拌釜、变量为模拟烟气体积流量，并建立体积气液传质系数关联；对碳化反应器设计与传质分析有参考价值，但非硫硅酸钙体系。",
+          "evidence": "摘要说明在large-batch stirred-tank reactor中改变gas volumetric flow rate，提出volumetric gas-liquid mass transfer coefficient correlation，并给出40°C、10%w/v条件。"
+        },
+        "results_value": {
+          "score": 7.0,
+          "reason": "给出了流量、气泡流型、传质系数、反应时间、PCC纯度及CO₂封存效率之间的定量关系，并确定较优流量条件；对水相碳化工艺有参考价值。",
+          "evidence": "摘要报告低流量均相区提高流量可缩短反应时间；CO₂封存效率随流量单调下降；10 L/min时>90% PCC purity和25% CO₂ sequestration efficiency。"
+        },
+        "novelty": {
+          "score": 6.2,
+          "reason": "创新主要在考察不同气相体积流量及气泡流型对反应器性能的影响，并提出该体系的体积传质系数关联；材料体系和反应路径并非全新。",
+          "evidence": "摘要称主要贡献为examination of reactor performance under varied gas volumetric flow rates，并提出mass transfer coefficient correlation。"
+        },
+        "transferability": {
+          "score": 6.0,
+          "reason": "可借鉴水相碳化反应器设计、气液传质参数、流量与流型分析、PCC纯度及CO₂封存效率评价；对硫硅酸钙制备和固相碳化直接帮助有限。",
+          "evidence": "摘要给出10 L/min、40°C、10%w/v及PCC回用于FGD的潜力，但未涉及ternesite或含硫硅酸钙矿相。"
+        }
+      },
+      "evidence_confidence": "medium",
+      "analysis_version": 2,
+      "recommendation": true,
+      "summary": {
+        "title_zh": "干燥模拟烟气体积流量对直接水相矿化搅拌釜反应器性能的影响",
+        "tldr": "【基于摘要】在搅拌釜中直接水相矿化FGD石膏，考察模拟烟气流量影响；10 L/min、40°C、10%w/v时PCC纯度>90%、CO₂封存效率25%。",
+        "motivation": "研究背景为利用FGD石膏捕集CO₂；现有问题在于气相体积流量与气泡流型对反应器性能影响不明。本文考察不同流量下的传质、反应时间、PCC纯度及CO₂封存效率。",
+        "method": "原料为FGD石膏，在大型间歇搅拌釜进行直接水相矿化；变量为干燥模拟烟气体积流量，条件含40°C、固液比10%w/v；表征PCC纯度并关联体积气液传质系数。",
+        "result": "低流量均相气泡区提高流量可增大体积传质系数、缩短反应时间；进入非均相区后趋势反转。CO₂封存效率随流量单调下降；PCC纯度和石膏转化受氨挥发控制；10 L/min时>90% PCC纯度、25%效率。",
+        "conclusion": "主要结论：10 L/min、40°C、10%w/v较合适，PCC可回用于FGD。创新点为流量-流型-传质关联。对我研究帮助有限：可借鉴水相碳化反应器设计、传质参数和PCC纯度评价；不涉及硫硅酸钙。"
+      },
+      "keywords": [
+        "FGD gypsum",
+        "direct aqueous mineral carbonation",
+        "gas volumetric flow rate",
+        "gas-liquid mass transfer",
+        "PCC"
+      ],
+      "direction": "Industrial Solid Waste Utilization and Mineral Carbonation"
+    },
+    "cached_at": "2026-12-21T16:03:45.688530"
+  }
+}
