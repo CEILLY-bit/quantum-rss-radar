@@ -161,10 +161,85 @@ class QuantumRSSRadarJekyll:
             logger.info("Fetching RSS feeds...")
             papers = fetch_all_feeds(self.feeds, self.config)
 
-            if test_mode:
-                # Limit papers for testing
-                papers = papers[:10]
-                logger.info(f"Test mode: Limiting to {len(papers)} papers")
+            import re
+            from html import unescape
+
+            # 材料工程文献关键词预筛选
+            def priority(p):
+                title = re.sub(r"<[^>]+>", "", unescape(p.title or ""))
+                t = re.sub(r"[-–—]", " ", title.lower().replace("₂", "2"))
+
+                # 第一优先级：硫硅酸钙
+                if re.search(r"ternesite|calcium sul[fp]h?osilicate|ca5\(sio4\)2so4", t):
+                    return 100
+
+                # 碳化相关
+                carbon = bool(re.search(
+                    r"carbonat|co2 mineral|carbon mineral", t))
+
+                # 水泥矿物相关
+                mineral = bool(re.search(
+                    r"belite|calcium silicate|c2s|clinker", t))
+
+                # 工业固废相关
+                waste = bool(re.search(
+                    r"carbide slag|carbide residue|coal gasification|phosphogypsum|"
+                    r"steel slag|desulfurization gypsum|cement kiln dust", t))
+
+                # 第二优先级：矿物及固废碳化
+                if carbon and (mineral or waste):
+                    return 90
+
+                # 第三优先级：固废利用及硫酸盐矿相
+                if waste or (mineral and re.search(
+                    r"sulfate|sulphate|gypsum", t)):
+                    return 80
+
+                # 第四优先级：水泥基材料碳化
+                if carbon and re.search(
+                    r"cement|slag|concrete|paste|curing|ash", t):
+                    return 70
+
+                # 第五优先级：矿渣激发及功能材料
+                if re.search(
+                    r"mineral carbonation|slag activation|activated slag|"
+                    r"carbonated scm|self sensing cement", t):
+                    return 60
+
+                return 0
+
+            # 测试模式最多10篇，正式模式最多30篇
+            limit = 10 if test_mode else 30
+
+            # 全部期刊统一排序
+            ranked = sorted(papers, key=priority, reverse=True)
+
+            chosen, extra, journals, seen = [], [], set(), set()
+
+            # 优先保留硫硅酸钙论文及不同期刊的候选论文
+            for p in ranked:
+                score = priority(p)
+                key = (p.doi or p.title).strip().lower()
+
+                if not score or key in seen:
+                    continue
+
+                seen.add(key)
+
+                if score == 100 or p.feed_name not in journals:
+                    chosen.append(p)
+                    journals.add(p.feed_name)
+                else:
+                    extra.append(p)
+
+            if papers and not chosen:
+                logger.info("No matching titles, skipping AI analysis")
+                return True
+
+            papers = (chosen + extra)[:limit]
+
+            logger.info("Preselection: %d candidates from %d journals",
+                        len(papers), len({p.feed_name for p in papers}))
 
             if not papers:
                 logger.warning("No papers fetched from RSS feeds")
