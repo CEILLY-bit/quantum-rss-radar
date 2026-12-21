@@ -79,7 +79,7 @@ def _feed_header_html(feed: FeedConfig, count: int) -> str:
         f' background:#f8f9fa; border-radius:4px;">'
         f'<h3 style="margin:0; font-size:16px; color:{color};">{label}</h3>'
         f'<span style="color:#6C757D; font-size:12px;">{count} papers · '
-        f"min score {feed.min_score:g} · top {feed.max_items}</span>"
+        f"min score {feed.min_score:g} · 每日精选 1 篇</span>"
         f"</div>"
     )
 
@@ -212,6 +212,7 @@ def send_feed_digests(
     feed_configs: dict[str, FeedConfig] | None = None,
     archive_dir: str | None = None,
     today=None,
+    current_pairs=None,
 ) -> dict[str, bool]:
     """Send one merged email per frequency group due today.
 
@@ -241,7 +242,7 @@ def send_feed_digests(
         groups.setdefault(f.update_frequency, []).append(f)
 
     archive_dir = archive_dir or config.archive_dir
-    records = history.load_jsonl_archive(archive_dir)
+    records = history.load_jsonl_archive(archive_dir) if current_pairs is None else []
     today = today or datetime.now().date()
 
     results: dict[str, bool] = {}
@@ -252,8 +253,12 @@ def send_feed_digests(
 
         sections: list[tuple[FeedConfig, list[tuple]]] = []
         for feed in group_feeds:
-            selected = select_feed_records(records, feed, today)
-            pairs = history.records_to_pairs(selected)
+            if current_pairs is not None:
+                pairs = [(p, a) for p, a in current_pairs if p.feed_name == feed.name
+                         and p.abstract and a.relevance_score >= feed.min_score]
+            else:
+                selected = select_feed_records(records, feed, today)
+                pairs = history.records_to_pairs(selected)
             if pairs:
                 sections.append((feed, pairs))
 
@@ -293,3 +298,4 @@ def _daily_top(sections, limit=1):
         if selected:
             result.append((feed, selected))
     return result
+

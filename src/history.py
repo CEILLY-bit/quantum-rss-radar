@@ -123,7 +123,22 @@ def load_jsonl_archive(archive_dir: str = "data/all") -> list[dict[str, Any]]:
             logger.warning(f"Failed to read archive file {f}: {e}")
 
     records = list(by_id.values())
-    merged = _merge_by_doi(records)
+    # A ScienceDirect PII is stable even when the first RSS record lacks a DOI.
+    by_pii = {}
+    rest = []
+    for row in records:
+        key = pii(row.get("link"))
+        if key:
+            by_pii.setdefault(key, []).append(row)
+        else:
+            rest.append(row)
+    for rows in by_pii.values():
+        best = _pick_best(rows).copy()
+        for field in ("authors", "doi"):
+            if not best.get(field):
+                best[field] = next((r[field] for r in rows if r.get(field)), best.get(field))
+        rest.append(best)
+    merged = _merge_by_doi(rest)
     logger.info(
         f"Archive loaded: {len(records)} records from {len(files)} file(s) "
         f"→ {len(merged)} after DOI merge"
@@ -139,7 +154,9 @@ def _pick_best(group: list[dict[str, Any]]) -> dict[str, Any]:
 
     journals = [r for r in group if is_journal(r)]
     pool = journals if journals else group
-    return max(pool, key=lambda r: (r.get("score", 0), len(str(r.get("abstract", "")))))
+    from .normalizer import usable
+    return max(pool, key=lambda r: (usable(r.get("abstract", "")), bool(r.get("doi")),
+                                   bool(r.get("authors")), r.get("analysis_timestamp") or ""))
 
 
 def _merge_by_doi(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -381,3 +398,10 @@ def records_to_pairs(
         except Exception as e:
             logger.warning(f"Skipping record in digest: {e}")
     return pairs
+
+
+def pii(link):
+    import re
+    match = re.search(r"/pii/(S[a-z0-9]+)(?:[/?#]|$)", link or "", re.I)
+    return match[1].lower() if match else ""
+

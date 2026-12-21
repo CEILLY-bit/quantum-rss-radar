@@ -157,7 +157,7 @@ def normalize_paper(paper: Paper) -> Paper:
     normalized = paper.copy()
     
     # Normalize title
-    normalized.title = normalize_title(paper.title)
+    normalized.title = clean_title(paper.title)
     
     # Normalize authors
     normalized.authors = normalize_authors(paper.authors)
@@ -311,7 +311,10 @@ def _lookup(url, params=None):
 
 def _supplement(p):
     from urllib.parse import quote
-    raw = _plain(p.abstract)
+    raw = _plain(re.sub(r"</(?:p|div|li)>", " ", p.abstract or "", flags=re.I))
+    names = re.search(r"Author\(s\):\s*(.+?)(?:\s+Abstract\b|$)", raw, re.I)
+    if not p.authors and names:
+        p.authors = [v.strip().rstrip(".") for v in names[1].split(",") if v.strip()]
     metadata = re.search(r"publication date\s*:|author\(s\)\s*:|^source\s*:", raw, re.I)
     abstract = re.split(r"\bAbstract\s*[:：]?\s*", raw, flags=re.I)[-1]
     if metadata and abstract == raw:
@@ -347,11 +350,11 @@ def _supplement(p):
                      for a in hit.get("author", [])]
             p.authors = list(filter(None, names)) or p.authors
             body = _plain(hit.get("abstract"))
-            if not origin and len(body.split()) >= 25:
+            if not usable(p.abstract) and usable(body):
                 p.abstract, origin = body, "Crossref"
     except Exception as exc:
         logger.warning("Crossref lookup skipped: %s", type(exc).__name__)
-    if doi and not origin:
+    if doi and not usable(p.abstract):
         try:
             record = _lookup("https://api.openalex.org/works/https://doi.org/" + quote(doi, safe="/"))
             index = record.get("abstract_inverted_index") or {}
@@ -362,6 +365,37 @@ def _supplement(p):
                 origin = "OpenAlex"
         except Exception as exc:
             logger.warning("OpenAlex lookup skipped: %s", type(exc).__name__)
+    if doi and not usable(p.abstract):
+        try:
+            item = _lookup("https://api.semanticscholar.org/graph/v1/paper/DOI:" +
+                           quote(doi, safe="/"), {"fields": "externalIds,abstract,authors"})
+            if str((item.get("externalIds") or {}).get("DOI")).lower() == doi:
+                if not p.authors:
+                    p.authors = [a["name"] for a in item.get("authors", []) if a.get("name")]
+                body = _plain(item.get("abstract"))
+                if usable(body):
+                    p.abstract, origin = body, "Semantic Scholar"
+        except Exception as exc:
+            logger.warning("Semantic Scholar lookup skipped: %s", type(exc).__name__)
+    if not usable(p.abstract):
+        p.abstract, origin = "", ""
     p.raw_data["abstract_source"] = origin or "仅标题"
     logger.info("Abstract source: %s | %s", p.raw_data["abstract_source"], p.feed_name)
+
+
+
+def usable(body):
+    text = _plain(body)
+    return (len(text.split()) >= 50 and not re.search(
+        r"publication date\s*:|author\(s\)\s*:|^source\s*:|abstract (unavailable|not available)",
+        text, re.I))
+
+
+def clean_title(value):
+    import html
+    text = html.unescape(value)
+    text = re.sub(r"<sub>\s*([0-9]+)\s*</sub>",
+                  lambda m: m[1].translate(str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")),
+                  text, flags=re.I)
+    return _plain(text)
 
