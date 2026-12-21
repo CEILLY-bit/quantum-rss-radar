@@ -101,11 +101,11 @@ jobs:
           echo "Running Quantum RSS Radar with environment variable configuration:"
           echo "  LLM_BASE_URL: ${LLM_BASE_URL:-Not set (using default)}"
           echo "  LLM_MODEL: ${LLM_MODEL:-Not set (using default: deepseek-chat)}"
-          echo "  LLM_API_KEY: ${LLM_API_KEY:0:10}... (first 10 chars)"
+         
           echo "  EMAIL_ENABLED: ${EMAIL_ENABLED:-false}"
 
           # Run the orchestrator (Jekyll version)
-          python -m src.orchestrator_jekyll --format all
+          python -m src.orchestrator_jekyll --format all --test           
 
           # ── Save log to /tmp so it's accessible after branch switch ──
           cp quantum_rss_radar_jekyll.log /tmp/pipeline.log 2>/dev/null || true
