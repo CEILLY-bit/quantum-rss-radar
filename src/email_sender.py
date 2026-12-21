@@ -6,6 +6,7 @@ and structured paper summaries.  Integrated directly into the
 pipeline — called by orchestrator_jekyll.py after data export.
 """
 
+from html import escape
 import logging
 import smtplib
 from datetime import datetime
@@ -114,6 +115,17 @@ def format_single_paper_html(
         authors_str += " et al."
     pub_str = paper.published.strftime("%b %d, %Y") if paper.published else "Unknown"
 
+    source = paper.raw_data.get("abstract_source") or ("RSS" if paper.abstract else "仅标题")
+    details = [("中文题名", analysis.summary.get("title_zh")),
+               ("DOI", paper.doi or "暂未匹配"), ("分析依据", source)]
+    if source == "仅标题" or not paper.abstract:
+        details.append(("阅读提示", "未取得摘要，评分仅供初筛。请点击原文核对实验和结论。"))
+    else:
+        details.extend([("一句话总结", analysis.tldr), ("研究目的", analysis.motivation),
+                        ("实验方法", analysis.method), ("主要结果", analysis.result),
+                        ("结论与借鉴", analysis.conclusion)])
+    detail_html = "".join(f'<p style="margin:6px 0;"><strong>{k}：</strong>{escape(str(v))}</p>'
+                          for k, v in details if v)
     rec_badge = (
         (
             '<span style="background:#7ED321; color:#fff; padding:2px 10px;'
@@ -130,14 +142,14 @@ def format_single_paper_html(
     <div style="margin-bottom:20px; padding:18px; border-left:4px solid {src_color};
                 background:#f8f9fa; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.08);">
         <h3 style="margin:0 0 6px; color:#212529; font-size:16px;">
-            {rank_str}{paper.title}
+            {rank_str}{escape(paper.title)}
         </h3>
         <div style="margin:6px 0; display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
             {src_tag} {dir_badge}
         </div>
         <p style="margin:4px 0; color:#6C757D; font-size:13px;">
-            <strong>Authors:</strong> {authors_str} &nbsp;|&nbsp;
-            <strong>Published:</strong> {pub_str}
+            <strong>作者：</strong> {escape(authors_str) or "暂未获取"} &nbsp;|&nbsp;
+            <strong>记录日期：</strong> {pub_str}
         </p>
         <p style="margin:6px 0;">
             <strong>Score:</strong>
@@ -147,14 +159,13 @@ def format_single_paper_html(
             {rec_badge}
         </p>
         <div style="margin:8px 0 0; font-size:13px; color:#212529;">
-            <p style="margin:4px 0;"><strong>TL;DR:</strong> {analysis.tldr}</p>
-            <p style="margin:4px 0;"><strong>Key Finding:</strong> {analysis.result}</p>
+            {detail_html}
         </div>
         <a href="{paper.link}" target="_blank"
            style="display:inline-block; background:#4A90E2; color:#fff;
                   padding:8px 16px; text-decoration:none; border-radius:4px;
                   margin-top:8px; font-size:13px; font-weight:600;">
-            Read Paper &rarr;
+            阅读原文 &rarr;
         </a>
     </div>
     """
@@ -217,3 +228,4 @@ def _send_smtp(subject: str, html: str, text: str, config: Config) -> bool:
     except Exception as e:
         logger.error(f"Failed to send email: {e}")
         return False
+

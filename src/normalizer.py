@@ -263,7 +263,9 @@ def enrich_paper_metadata(paper: Paper) -> Paper:
     Returns:
         Enriched paper
     """
-    enriched = paper.copy()
+    enriched = paper.model_copy(deep=True)
+    if "sciencedirect.com/" in paper.link.lower():
+        _supplement(enriched)
     
     # Extract keywords from title
     keywords = extract_keywords_from_title(paper.title)
@@ -280,8 +282,86 @@ def enrich_paper_metadata(paper: Paper) -> Paper:
     enriched.raw_data["is_review"] = is_review
     
     # Estimate reading time from abstract length
-    word_count = len(paper.abstract.split())
+    word_count = len(enriched.abstract.split())
     reading_time_minutes = max(1, word_count // 200)  # ~200 words per minute
     enriched.raw_data["estimated_reading_time_minutes"] = reading_time_minutes
     
     return enriched
+def _plain(value):
+    import html
+    return " ".join(re.sub(r"<[^>]+>", "", html.unescape(value or "")).split())
+
+
+def _key(value):
+    import unicodedata
+    return "".join(ch for ch in unicodedata.normalize("NFKC", _plain(value)).casefold()
+                   if ch.isalnum())
+
+
+def _lookup(url, params=None):
+    import json
+    from urllib.request import Request, urlopen
+    from urllib.parse import urlencode
+    if params:
+        url += "?" + urlencode(params)
+    req = Request(url, headers={"User-Agent": "MaterialsDigest/1.0 (https://github.com/CEILLY-bit/quantum-rss-radar)"})
+    with urlopen(req, timeout=6) as response:
+        return json.loads(response.read(3000000))
+
+
+def _supplement(p):
+    from urllib.parse import quote
+    raw = _plain(p.abstract)
+    metadata = re.search(r"publication date\s*:|author\(s\)\s*:|^source\s*:", raw, re.I)
+    abstract = re.split(r"\bAbstract\s*[:：]?\s*", raw, flags=re.I)[-1]
+    if metadata and abstract == raw:
+        abstract = ""
+    p.abstract = abstract if len(abstract.split()) >= 25 else ""
+    origin = "RSS" if p.abstract else ""
+    pii = re.search(r"/pii/(S[a-z0-9]+)", p.link, re.I)
+    doi = (p.doi or "").lower()
+    try:
+        base = "https://api.crossref.org/works"
+        if doi:
+            hits = [_lookup(base + "/" + quote(doi, safe="/"))["message"]]
+        else:
+            hits = _lookup(base, {"query.title": _plain(p.title), "rows": 5})["message"]["items"]
+        matches = {}
+        for hit in hits:
+            candidate = (hit.get("DOI") or "").lower()
+            if not candidate.startswith("10.") or (doi and doi != candidate):
+                continue
+            ids = [i.lower() for i in hit.get("alternative-id", []) if i]
+            journals = [_key(v) for v in hit.get("container-title", [])]
+            exact_pii = pii and pii[1].lower() in ids
+            if pii and any(i.startswith("s") and len(i)==17 for i in ids) and not exact_pii:
+                continue
+            if not (doi or exact_pii or (_key(p.feed_name) in journals and
+                    _key(p.title) in [_key(v) for v in hit.get("title", [])])):
+                continue
+            matches[candidate] = hit
+        if len(matches) == 1:
+            doi, hit = next(iter(matches.items()))
+            p.doi = doi
+            names = [" ".join(filter(None, [a.get("given"), a.get("family") or a.get("name")]))
+                     for a in hit.get("author", [])]
+            p.authors = list(filter(None, names)) or p.authors
+            body = _plain(hit.get("abstract"))
+            if not origin and len(body.split()) >= 25:
+                p.abstract, origin = body, "Crossref"
+    except Exception as exc:
+        logger.warning("Crossref lookup skipped: %s", type(exc).__name__)
+    if doi and not origin:
+        try:
+            record = _lookup("https://api.openalex.org/works/https://doi.org/" + quote(doi, safe="/"))
+            index = record.get("abstract_inverted_index") or {}
+            words = sorted((pos, word) for word, positions in index.items() for pos in positions)
+            if (str(record.get("doi")).lower() == "https://doi.org/" + doi and len(words) >= 25
+                    and [x for x, _ in words] == list(range(len(words)))):
+                p.abstract = " ".join(word for _, word in words)
+                origin = "OpenAlex"
+        except Exception as exc:
+            logger.warning("OpenAlex lookup skipped: %s", type(exc).__name__)
+    p.raw_data["abstract_source"] = origin or "仅标题"
+    logger.info("Abstract source: %s | %s", p.raw_data["abstract_source"], p.feed_name)
+
