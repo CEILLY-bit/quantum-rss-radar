@@ -208,8 +208,8 @@ class QuantumRSSRadarJekyll:
 
                 return 0
 
-            # 测试模式最多10篇，正式模式最多30篇
-            limit = 10 if test_mode else 30
+            # 每次最多送 3 篇候选给模型评分，日报只发送最高分的 1 篇
+            limit = 1 if test_mode else 3
 
             # 全部期刊统一排序
             ranked = sorted(papers, key=priority, reverse=True)
@@ -236,7 +236,7 @@ class QuantumRSSRadarJekyll:
                 logger.info("No matching titles, skipping AI analysis")
                 return True
 
-            papers = (chosen + extra)[:limit]
+            papers = sorted(chosen + extra, key=priority, reverse=True)[:limit]
 
             logger.info("Preselection: %d candidates from %d journals",
                         len(papers), len({p.feed_name for p in papers}))

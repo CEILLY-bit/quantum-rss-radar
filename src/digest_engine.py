@@ -281,7 +281,7 @@ def send_feed_digests(
     return results
 
 
-def _daily_top(sections, limit=10):
+def _daily_top(sections, limit=1):
     """Keep the highest scores across journals, retaining the journal headers."""
     ranked = sorted(
         ((pair[1].relevance_score, i, j) for i, (_, pairs) in enumerate(sections)
