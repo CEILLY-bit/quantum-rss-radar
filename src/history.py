@@ -219,6 +219,8 @@ _ANALYSIS_FIELDS = [
     "score",
     "recommended",
     "direction",
+    "title_zh",
+    "abstract_source",
     "tldr",
     "motivation",
     "method",
@@ -268,6 +270,7 @@ def canonical_record(group: List[Dict[str, Any]]) -> Dict[str, Any]:
             out["doi"] = member["doi"]
         if len(str(member.get("abstract", ""))) > len(str(out.get("abstract", ""))):
             out["abstract"] = member["abstract"]
+            out["abstract_source"] = member.get("abstract_source") or "来源未记录"
         if len(member.get("authors", [])) > len(out.get("authors", [])):
             out["authors"] = member["authors"]
 
@@ -331,13 +334,14 @@ def record_to_paper(record: dict[str, Any]) -> Paper:
         tags=record.get("tags", []),
         doi=record.get("doi") or None,
         alternate_link=record.get("alternate_link") or None,
-        raw_data={"arxiv_id": record.get("id", "")},
+        raw_data={"arxiv_id": record.get("id", ""), "abstract_source": record.get("abstract_source") or ("来源未记录" if record.get("abstract") else "仅标题")},
     )
 
 
 def record_to_analysis(record: dict[str, Any]) -> PaperAnalysis:
     """Convert a flat archive record back into a PaperAnalysis object."""
     summary = {
+        "title_zh": record.get("title_zh") or "",
         "tldr": record.get("tldr", ""),
         "motivation": record.get("motivation", ""),
         "method": record.get("method", ""),

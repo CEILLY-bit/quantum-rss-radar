@@ -257,6 +257,8 @@ def send_feed_digests(
             if pairs:
                 sections.append((feed, pairs))
 
+        if freq.value == "daily":
+            sections = _daily_top(sections)
         if not sections:
             logger.warning(f"[{freq.value}] due but no papers matched — skipping")
             results[freq.value] = False
@@ -277,3 +279,17 @@ def send_feed_digests(
         results[freq.value] = ok
 
     return results
+
+
+def _daily_top(sections, limit=10):
+    """Keep the highest scores across journals, retaining the journal headers."""
+    ranked = sorted(
+        ((pair[1].relevance_score, i, j) for i, (_, pairs) in enumerate(sections)
+         for j, pair in enumerate(pairs)), key=lambda row: row[0], reverse=True)
+    keep = {(i, j) for _, i, j in ranked[:limit]}
+    result = []
+    for i, (feed, pairs) in enumerate(sections):
+        selected = [pair for j, pair in enumerate(pairs) if (i, j) in keep]
+        if selected:
+            result.append((feed, selected))
+    return result

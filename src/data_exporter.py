@@ -363,6 +363,8 @@ class DataExporter:
             "title": paper.title,
             "authors": paper.authors,
             "abstract": paper.abstract,
+            "abstract_source": paper.raw_data.get("abstract_source", "RSS" if paper.abstract else "仅标题"),
+            "title_zh": analysis.summary.get("title_zh", ""),
             "link": paper.link,
             "doi": getattr(paper, "doi", None),
             "alternate_link": getattr(paper, "alternate_link", None),
