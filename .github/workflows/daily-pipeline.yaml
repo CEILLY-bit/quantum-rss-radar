@@ -2,19 +2,9 @@ name: Quantum RSS Radar - Daily Pipeline
 
 on:
   schedule:
-    # Run daily at 2:00 PM Beijing Time (UTC+8 → UTC 6:00).
-    # Must run AFTER arXiv's daily refresh (~midnight US Eastern = ~12:00
-    # Beijing) so mainland China fetches the SAME day's listings; the old
-    # 10:00 Beijing run caught only the previous day's arXiv content.
-    - cron: "0 6 * * *"
-  workflow_dispatch: # Allow manual triggering
-  push:
-    branches: [master]
-    paths:
-      - "src/**"
-      - "config/**"
-      - ".github/workflows/daily-pipeline.yaml"
-      - "jekyll_site/**"
+    # 每天北京时间早上8点自动运行
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
 # Only one pipeline at a time: concurrent runs race on the `data` branch and
 # the Pages deployment, and the loser's "push data" step fails.
