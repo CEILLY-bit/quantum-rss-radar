@@ -2,8 +2,8 @@ name: Quantum RSS Radar - Daily Pipeline
 
 on:
   schedule:
-    # 每天北京时间早上8点自动运行
-    - cron: "0 0 * * *"
+    # 每天北京时间早上8点17分自动运行
+    - cron: "17 0 * * *"
   workflow_dispatch:
 
 # Only one pipeline at a time: concurrent runs race on the `data` branch and
@@ -516,7 +516,10 @@ jobs:
   # `github-pages` environment (and its required approvals, if any) only
   # gates publishing, never the data pipeline.
   # ─────────────────────────────────────────────────────────────────
-  deploy-pages:
+    deploy-pages:
+    if: false
+    needs: run-pipeline
+    runs-on: ubuntu-latest
     needs: run-pipeline
     runs-on: ubuntu-latest
     permissions:
