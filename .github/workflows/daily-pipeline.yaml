@@ -2,8 +2,10 @@ name: Quantum RSS Radar - Daily Pipeline
 
 on:
   schedule:
-    # 每天北京时间早上8点17分自动运行
+    # Asia/Shanghai: 08:17, 09:37, 12:23. All entries use UTC.
     - cron: "17 0 * * *"
+    - cron: "37 1 * * *"
+    - cron: "23 4 * * *"
   workflow_dispatch:
 
 # Only one pipeline at a time: concurrent runs race on the `data` branch and
@@ -62,8 +64,9 @@ jobs:
           uv sync
 
       - name: Run Quantum RSS Radar
-        continue-on-error: true
         env:
+          RADAR_DAILY_GUARD: "1"
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
           # LLM Configuration (required)
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
 
