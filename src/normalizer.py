@@ -298,15 +298,57 @@ def _key(value):
                    if ch.isalnum())
 
 
+_pause_until = {}
+_lookup_deadline = None
+
+
+def start_lookup_budget(seconds=1500):
+    import time
+    global _lookup_deadline
+    _lookup_deadline = time.monotonic() + seconds
+    _pause_until.clear()
+
+
 def _lookup(url, params=None):
+    """Retry transient public metadata failures once. Never retry a model request."""
     import json
-    from urllib.request import Request, urlopen
-    from urllib.parse import urlencode
+    import os
+    import time
+    from urllib.request import Request, build_opener, HTTPRedirectHandler
+    from urllib.parse import urlencode, urlsplit
+    from urllib.error import HTTPError, URLError
+
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self, *args):
+            return None
+
+    host = urlsplit(url).hostname
     if params:
         url += "?" + urlencode(params)
-    req = Request(url, headers={"User-Agent": "MaterialsDigest/1.0 (https://github.com/CEILLY-bit/quantum-rss-radar)"})
-    with urlopen(req, timeout=6) as response:
-        return json.loads(response.read(3000000))
+    headers = {"User-Agent": "MaterialsDigest/1.0 (https://github.com/CEILLY-bit/quantum-rss-radar)",
+               "Accept": "application/json"}
+    if host == "api.elsevier.com":
+        headers["X-ELS-APIKey"] = os.environ["ELSEVIER_API_KEY"]
+    opener = build_opener(NoRedirect()) if host == "api.elsevier.com" else build_opener()
+    for attempt in range(2):
+        now = time.monotonic()
+        if now < _pause_until.get(host, 0) or (_lookup_deadline and now >= _lookup_deadline):
+            return {}
+        try:
+            with opener.open(Request(url, headers=headers), timeout=15) as r:
+                return json.loads(r.read(3000000))
+        except HTTPError as exc:
+            logger.warning("Metadata %s HTTP %d", host, exc.code)
+            if exc.code in (401, 403, 429):
+                wait = str(exc.headers.get("Retry-After") or "")
+                _pause_until[host] = now + (max(60, int(wait)) if wait.isdigit() else 300)
+                return {}
+            if exc.code not in (408, 500, 502, 503, 504) or attempt:
+                raise
+        except (TimeoutError, URLError, ConnectionError, json.JSONDecodeError):
+            if attempt:
+                raise
+        time.sleep(2)
 
 
 def _supplement(p):
@@ -322,7 +364,25 @@ def _supplement(p):
     p.abstract = abstract if len(abstract.split()) >= 25 else ""
     origin = "RSS" if p.abstract else ""
     pii = re.search(r"/pii/(S[a-z0-9]+)", p.link, re.I)
-    doi = (p.doi or "").lower()
+    import os
+    doi = (p.doi or "").strip().lower()
+    if pii and os.getenv("ELSEVIER_API_KEY") and not usable(p.abstract):
+        try:
+            doc = _lookup("https://api.elsevier.com/content/article/pii/" + pii[1],
+                          {"view": "META"})
+            core = doc.get("full-text-retrieval-response", {}).get("coredata", {})
+            got = str(core.get("prism:doi") or "").strip().lower()
+            same = str(core.get("pii") or "").lower() == pii[1].lower()
+            if (same or (doi and got == doi) or
+                    (_key(core.get("dc:title")) == _key(p.title) and
+                     _key(core.get("prism:publicationName")) == _key(p.feed_name))):
+                if not doi and got.startswith("10."):
+                    p.doi = doi = got
+                body = _plain(core.get("dc:description"))
+                if usable(body) and (not got or got == doi):
+                    p.abstract, origin = body, "Elsevier"
+        except Exception as exc:
+            logger.warning("Elsevier lookup skipped: %s", type(exc).__name__)
     try:
         base = "https://api.crossref.org/works"
         if doi:
@@ -354,9 +414,27 @@ def _supplement(p):
                 p.abstract, origin = body, "Crossref"
     except Exception as exc:
         logger.warning("Crossref lookup skipped: %s", type(exc).__name__)
-    if doi and not usable(p.abstract):
+    if not usable(p.abstract):
         try:
-            record = _lookup("https://api.openalex.org/works/https://doi.org/" + quote(doi, safe="/"))
+            base = "https://api.openalex.org/works"
+            if doi:
+                record = _lookup(base + "/https://doi.org/" + quote(doi, safe="/"))
+            else:
+                # If Crossref timed out, do not require a DOI to start the search.
+                hits = _lookup(base, {"search": _plain(p.title), "per_page": 5})
+                matches = []
+                for item in hits.get("results", []):
+                    journal = ((item.get("primary_location") or {}).get("source") or {})
+                    if (_key(item.get("title")) == _key(p.title) and
+                            _key(journal.get("display_name")) == _key(p.feed_name) and
+                            str(item.get("doi")).lower().startswith("https://doi.org/10.")):
+                        matches.append(item)
+                record = matches[0] if len(matches) == 1 else {}
+                if record:
+                    p.doi = doi = record["doi"].lower().removeprefix("https://doi.org/")
+                    if not p.authors:
+                        p.authors = [a["author"]["display_name"] for a in record.get("authorships", [])
+                                     if (a.get("author") or {}).get("display_name")]
             index = record.get("abstract_inverted_index") or {}
             words = sorted((pos, word) for word, positions in index.items() for pos in positions)
             if (str(record.get("doi")).lower() == "https://doi.org/" + doi and len(words) >= 25
